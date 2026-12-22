@@ -137,7 +137,6 @@
     ],
     "more_title": "Einnig smíðað",
     "more": [
-      ["efna.is", "Birgðakerfi fyrir skóla: pantaðu vörur á einfaldri íslensku í stað eyðublaða.", "https://efna.is"],
       ["Preinscripcions 3.0", "Greiningarvettvangur (50.000+ færslur, Flask/Angular/R/PostgreSQL, einkunn 9,7/10).", "https://upcommons.upc.edu/entities/publication/3b784391-9b1d-4f94-b9ef-7efaed6805ca"]
     ]
   },
@@ -167,7 +166,7 @@
         "current": true,
         "points": [
           "Afhendi sérsniðinn hugbúnað fyrir lítil íslensk fyrirtæki frá þarfagreiningu til reksturs og þjónustu.",
-          "Smíðaði og rek StimplApp (fjölleigjenda SaaS) og efna.is (birgðakerfi fyrir skóla).",
+          "Smíðaði og rek StimplApp, fjölleigjenda SaaS-kerfi fyrir stimpilklukku með QR-kóðum og starfsmannastjórnun.",
           "Leiðbeini starfsnema í hlutastarfi á sviði samfélagsmiðla með GitHub Projects og vikulegum fundum."
         ]
       },

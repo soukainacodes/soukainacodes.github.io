@@ -137,7 +137,6 @@
     ],
     "more_title": "También he construido",
     "more": [
-      ["efna.is", "Sistema de inventario para escuelas: pedir materiales en islandés sencillo en lugar de formularios.", "https://efna.is"],
       ["Preinscripcions 3.0", "Plataforma analítica con metadatos (50.000+ registros, Flask/Angular/R/PostgreSQL, nota 9,7/10).", "https://upcommons.upc.edu/entities/publication/3b784391-9b1d-4f94-b9ef-7efaed6805ca"]
     ]
   },
@@ -167,7 +166,7 @@
         "current": true,
         "points": [
           "Desarrollo software a medida para pequeñas empresas islandesas desde el análisis inicial hasta la producción y el soporte.",
-          "Construí y opero StimplApp (SaaS multiinquilino) y efna.is (inventario escolar).",
+          "Construí y opero StimplApp, un SaaS multiinquilino para control de asistencia con QR y gestión de personal.",
           "Coordino a una becaria de redes sociales a tiempo parcial con GitHub Projects y reuniones semanales."
         ]
       },

@@ -513,7 +513,7 @@ main { display: block; perspective: 1400px; }
 
 .more-h { font: 500 13px var(--f-mono); color: var(--text-3); margin: 36px 0 8px; letter-spacing: .01em; }
 .more-h::before { content: "+ "; color: var(--acc); }
-.more { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; }
+.more { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); column-gap: 40px; }
 .more-i { display: grid; gap: 4px; padding: 14px 0; border-top: 1px solid var(--line); }
 .more-n { font: 500 14px var(--f-mono); color: var(--text); text-decoration: none; letter-spacing: -.02em; }
 a.more-n { color: var(--acc); }

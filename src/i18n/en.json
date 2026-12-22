@@ -137,7 +137,6 @@
     ],
     "more_title": "Also built",
     "more": [
-      ["efna.is", "Inventory system for schools: request supplies in plain Icelandic instead of forms.", "https://efna.is"],
       ["Preinscripcions 3.0", "Metadata-driven analytics platform (50,000+ records, Flask/Angular/R/PostgreSQL, graded 9.7/10).", "https://upcommons.upc.edu/entities/publication/3b784391-9b1d-4f94-b9ef-7efaed6805ca"]
     ]
   },
@@ -167,7 +166,7 @@
         "current": true,
         "points": [
           "Deliver custom software for Icelandic small businesses from discovery to production and support.",
-          "Built and operate StimplApp (multi-tenant SaaS) and efna.is (school inventory system).",
+          "Built and operate StimplApp, a multi-tenant SaaS for QR-based attendance and workforce management.",
           "Manage a part-time social-media intern via GitHub Projects and weekly review calls."
         ]
       },
