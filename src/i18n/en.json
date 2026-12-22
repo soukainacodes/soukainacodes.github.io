@@ -1,0 +1,266 @@
+{
+  "lang": "en",
+  "locale": "en_GB",
+  "path": "",
+  "meta": {
+    "title": "Soukaina Mahboub Mehboub · Cybersecurity",
+    "description": "MSc cybersecurity student at the University of Iceland, Gagnaþon 2026 1st place winner, looking for an internship or junior role in cybersecurity and IT security.",
+    "og_title": "Soukaina Mahboub Mehboub · Cybersecurity",
+    "og_description": "Cybersecurity MSc in Reykjavík. 1st place at Gagnaþon 2026 (Statistics Iceland), ESP32 rogue AP & ML detector, production SaaS and hardened infrastructure."
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "close": "Close",
+    "theme": "Switch colour theme",
+    "theme_dark": "Dark",
+    "theme_light": "Light",
+    "language": "Language",
+    "download_cv": "Download CV (PDF)",
+    "cv_note": "2 pages, English",
+    "scroll": "scroll to zoom",
+    "section": "section",
+    "back_top": "Back to top",
+    "local_time": "local time",
+    "hud_depth": "DEPTH"
+  },
+  "nav": {
+    "gagnathon": "Gagnaþon",
+    "projects": "Projects",
+    "about": "About",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "hero": {
+    "kicker": "Cybersecurity · Reykjavík, Iceland",
+    "positioning": "Looking for an internship or a junior role in cybersecurity and IT security.",
+    "tagline": "I build systems and measure them on real hardware and in production.",
+    "cta_projects": "Explore work",
+    "terminal_title": "soukaina@reykjavik",
+    "status": [
+      ["user", "soukaina"],
+      ["focus", "cybersecurity & IT security"],
+      ["based", "Reykjavík, Iceland"],
+      ["seeking", "internship / junior security role"],
+      ["award", "1st place, Gagnaþon 2026"]
+    ],
+    "status_time_key": "local",
+    "stats": [
+      ["1st", "place at Gagnaþon 2026, Statistics Iceland hackathon"],
+      ["1.00", "precision & recall on 98 live beacons (AL-GHUL)"],
+      ["~35", "Docker containers on my own hardened server"],
+      ["5", "languages (EN, ES, CA, FR, IS)"]
+    ]
+  },
+  "gagnathon": {
+    "title": "Gagnaþon 2026",
+    "badge": "1st place · Track 2",
+    "eyebrow": "Statistics Iceland (Hagstofa Íslands) · November 2026",
+    "headline": "Won 1st place at Gagnaþon 2026 with Spurðu Hagstofuna.",
+    "summary": "A bilingual (Icelandic and English) question-answering assistant for Statistics Iceland. It finds the right official tables, queries live data, and answers with exact figures and the source table. When data does not exist, it says so instead of guessing.",
+    "points": [
+      "Ran open LLMs (Gemma, Qwen) on the JURECA supercomputer in Jülich using SLURM GPU jobs.",
+      "Built frozen test sets and a separate dev set, keeping only changes that measured better.",
+      "Built as a two-person team and took 1st place in Track 2."
+    ],
+    "facts": [
+      ["Result", "1st place · Track 2"],
+      ["Host", "Hagstofa Íslands (Statistics Iceland)"],
+      ["Models", "Gemma, Qwen on JURECA (SLURM GPU)"],
+      ["Rule", "Keep only what measures better"]
+    ],
+    "photo_tag": "PHOTO PLACEHOLDER · GAGNAÞON 2026",
+    "photo_title": "Winning photo coming soon",
+    "photo_hint": "Drop image at assets/gagnathon-2026.jpg to display it here.",
+    "photo_alt": "Soukaina winning 1st place at Gagnaþon 2026, Statistics Iceland hackathon"
+  },
+  "projects": {
+    "title": "Projects",
+    "intro": "Real hardware, production software and self-hosted infrastructure.",
+    "items": [
+      {
+        "id": "alghul",
+        "featured": true,
+        "name": "AL-GHUL vs the Watcher",
+        "subtitle": "Rogue WiFi access point & ML detector",
+        "badge": "Wireless security",
+        "badge_kind": "sec",
+        "context": "ESP32-S3 hardware · C / ESP-IDF · Python RandomForest · Fall 2026",
+        "summary": "A rogue WiFi access point (evil twin) on an ESP32-S3 facing “the Watcher”, a machine-learning detector that spots the fake by its radio fingerprint. Tested in an isolated home lab with no deauthentication and no jamming.",
+        "points": [
+          "Firmware in C with ESP-IDF (radio capture, control channel, OTA updates) plus a second ESP32 sniffing the air.",
+          "100% detection and 0% false positives across 6 live rounds while the twin changed disguises.",
+          "Demonstrated plain-text secret recovery when ESP32 flash encryption is off, and documented flash encryption + secure boot mitigations."
+        ],
+        "meters_title": "watcher.eval · 98 live beacons",
+        "meters": [
+          ["accuracy", "1.00", 100],
+          ["precision", "1.00", 100],
+          ["recall", "1.00", 100],
+          ["false positives", "0.00", 0]
+        ],
+        "aside": "Al-ghul comes from Arabic folklore: a creature that takes a familiar shape to lure travellers.",
+        "tags": ["ESP32-S3", "C", "ESP-IDF", "Python", "RandomForest", "Evil twin"]
+      },
+      {
+        "id": "stimplapp",
+        "name": "StimplApp",
+        "subtitle": "Multi-tenant SaaS",
+        "badge": "In production",
+        "badge_kind": "live",
+        "context": "LausnaNet · built and run end to end",
+        "summary": "Multi-tenant SaaS for QR-based attendance and workforce management, built and operated through LausnaNet on my own server.",
+        "points": [
+          "Company-isolated tenant data and department-scoped MANAGER permissions.",
+          "GitHub Actions CI with automated UI deploys (DB backup first, auto-rollback on failed health checks); schema, auth and API changes require manual review.",
+          "LLM release reporter with prompt-injection guardrails, secret-leak prevention and strict schema validation."
+        ],
+        "tags": ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Docker", "GitHub Actions"]
+      },
+      {
+        "id": "homelab",
+        "name": "Hardened home server",
+        "subtitle": "Self-hosted infrastructure",
+        "badge": "Always on",
+        "badge_kind": "live",
+        "context": "Raspberry Pi 5 · 16 GB RAM · 1 TB NVMe · Ubuntu",
+        "summary": "Self-hosted server running ~35 Docker containers and ~30 systemd services, monitored and hardened like a small production environment.",
+        "points": [
+          "Hardening: ufw with SSH rate limiting, fail2ban, auditd and daily AIDE file-integrity reports.",
+          "Observability: Prometheus, Grafana, Alertmanager, SMART disk checks and watchdog.",
+          "Networking & mail: Pi-hole + Unbound DNS with keepalived failover, Akvorado flow analytics, TLS reverse proxy, Tailscale VPN and LausnaNet mailcow."
+        ],
+        "tags": ["Linux", "Docker", "Prometheus", "fail2ban", "AIDE", "DNS"]
+      }
+    ],
+    "more_title": "Also built",
+    "more": [
+      ["efna.is", "Inventory system for schools: request supplies in plain Icelandic instead of forms.", "https://efna.is"],
+      ["Preinscripcions 3.0", "Metadata-driven analytics platform (50,000+ records, Flask/Angular/R/PostgreSQL, graded 9.7/10).", "https://upcommons.upc.edu/entities/publication/3b784391-9b1d-4f94-b9ef-7efaed6805ca"]
+    ]
+  },
+  "about": {
+    "title": "About",
+    "paras": [
+      "I studied computer science in Barcelona and machine learning in Helsinki, and now I live in Iceland. Alongside my MSc in cybersecurity at the University of Iceland, I run LausnaNet, where I build and maintain software for Icelandic small businesses.",
+      "I enjoy practical, verifiable engineering: detectors with measured false-positive rates, releases that roll back cleanly, and explaining technical choices in plain words to non-technical clients."
+    ],
+    "card_title": "fingerprint",
+    "card": [
+      ["cities", "Barcelona · Helsinki · Reykjavík"],
+      ["focus", "cybersecurity, hardening, ML detection"],
+      ["company", "LausnaNet, since June 2025"],
+      ["speaks", "English, Spanish, Catalan, French, Icelandic"]
+    ],
+    "card_note": "I named my company in Icelandic (LausnaNet) and my rogue access point in Arabic (AL-GHUL)."
+  },
+  "experience": {
+    "title": "Experience",
+    "items": [
+      {
+        "role": "Founder & Software Engineer",
+        "org": "LausnaNet",
+        "place": "Selfoss, Iceland",
+        "dates": "Jun 2025 → Present",
+        "current": true,
+        "points": [
+          "Deliver custom software for Icelandic small businesses from discovery to production and support.",
+          "Built and operate StimplApp (multi-tenant SaaS) and efna.is (school inventory system).",
+          "Manage a part-time social-media intern via GitHub Projects and weekly review calls."
+        ]
+      },
+      {
+        "role": "Software Engineering Intern",
+        "org": "Barcelona Diputació, Institut del Teatre",
+        "place": "Barcelona, Spain",
+        "dates": "May 2025 → Jun 2025",
+        "points": [
+          "Led a server migration cutting downtime by 60% and built fullstack services (Java, TypeScript, Node.js) for 10,000+ users.",
+          "Optimised a 500,000+ record PostgreSQL database (40% faster loads) and led the DSpace 7.6 migration for 15,000+ cultural artifacts."
+        ]
+      },
+      {
+        "role": "Data Analyst Intern",
+        "org": "Stripe",
+        "place": "Remote, Barcelona",
+        "dates": "Oct 2022 → May 2025",
+        "points": [
+          "Risk modelling on 100,000+ transactions (Python, R) and fraud detection models reaching 85% accuracy.",
+          "Automated Tableau and Power BI dashboards, cutting manual reporting by 70%."
+        ]
+      },
+      {
+        "role": "IT Intern",
+        "org": "Polytechnic University of Catalonia (UPC)",
+        "place": "Barcelona, Spain",
+        "dates": "Feb 2022 → Nov 2022",
+        "points": [
+          "Technical support for 500+ users (95% SLA), Microsoft 365, Active Directory, Windows Server and device setup."
+        ]
+      }
+    ]
+  },
+  "education": {
+    "title": "Education",
+    "items": [
+      {
+        "degree": "MSc in Computer Science (Cybersecurity)",
+        "school": "University of Iceland (Háskóli Íslands)",
+        "place": "Reykjavík, Iceland",
+        "dates": "Aug 2026 → Present",
+        "current": true,
+        "detail": "Cybersecurity focus (with Computer Security at Reykjavík University)"
+      },
+      {
+        "degree": "BSc in Computer Science",
+        "school": "Polytechnic University of Catalonia (UPC BarcelonaTech)",
+        "place": "Barcelona, Spain",
+        "dates": "2020 → 2025",
+        "detail": "Thesis graded 9.7/10"
+      },
+      {
+        "degree": "Erasmus exchange, Human-Centered Machine Learning",
+        "school": "Aalto University",
+        "place": "Helsinki, Finland",
+        "dates": "2022"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Skills & Languages",
+    "groups": [
+      ["Security & hardening", ["Linux", "ufw", "fail2ban", "auditd", "AIDE", "TLS", "Tailscale", "nmap", "Burp Suite", "OWASP ZAP", "sqlmap", "hashcat", "OpenVAS", "psad", "GreyNoise", "Shodan"]],
+      ["Secure engineering", ["prompt-injection guardrails", "least-privilege permissions", "secrets handling", "output validation"]],
+      ["Programming & embedded", ["Python", "C", "ESP32-S3", "ESP-IDF", "TypeScript", "Java", "SQL", "Bash", "R"]],
+      ["Infrastructure & web", ["Docker", "systemd", "Prometheus", "Grafana", "Next.js", "PostgreSQL", "Prisma", "GitHub Actions", "Microsoft 365", "Active Directory", "Windows Server"]]
+    ]
+  },
+  "languages": {
+    "title": "Languages",
+    "items": [
+      ["English", "Native", 5],
+      ["Spanish", "Native", 5],
+      ["Catalan", "Native", 5],
+      ["French", "Advanced (C1)", 4],
+      ["Icelandic", "Advanced", 4]
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "Open to internships and junior roles in cybersecurity and IT security.",
+    "closing": "If that sounds like someone worth talking to, I would welcome the conversation.",
+    "email": "email",
+    "phone": "phone",
+    "linkedin": "linkedin",
+    "github": "github",
+    "location": "location",
+    "location_value": "Reykjavík, Iceland",
+    "noscript_email": "soukaina.mahboub.sm [at] gmail [dot] com"
+  },
+  "footer": {
+    "line": "Static site. No cookies, no trackers.",
+    "updated": "Updated December 2026"
+  }
+}

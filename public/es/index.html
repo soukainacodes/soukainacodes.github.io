@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soukaina Mahboub Mehboub · Ciberseguridad</title>
+<meta name="description" content="Estudiante de máster en ciberseguridad en la Universidad de Islandia, ganadora del Gagnaþon 2026. Busco prácticas o puesto junior en ciberseguridad.">
+<meta name="author" content="Soukaina Mahboub Mehboub">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#07090b" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2f4f1" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://soukaina.lausnanet.is/es/">
+<link rel="alternate" hreflang="en" href="https://soukaina.lausnanet.is/"><link rel="alternate" hreflang="is" href="https://soukaina.lausnanet.is/is/"><link rel="alternate" hreflang="es" href="https://soukaina.lausnanet.is/es/"><link rel="alternate" hreflang="fr" href="https://soukaina.lausnanet.is/fr/"><link rel="alternate" hreflang="x-default" href="https://soukaina.lausnanet.is/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Soukaina Mahboub Mehboub">
+<meta property="og:title" content="Soukaina Mahboub Mehboub · Ciberseguridad">
+<meta property="og:description" content="Ciberseguridad en Reikiavik. 1.er puesto en el Gagnaþon 2026 (Instituto de Estadística de Islandia), punto de acceso falso + detector ML en ESP32, SaaS en producción e infraestructura bastionada.">
+<meta property="og:url" content="https://soukaina.lausnanet.is/es/">
+<meta property="og:image" content="https://soukaina.lausnanet.is/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Soukaina Mahboub Mehboub, cybersecurity">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_GB"><meta property="og:locale:alternate" content="is_IS"><meta property="og:locale:alternate" content="fr_FR">
+<meta property="profile:first_name" content="Soukaina">
+<meta property="profile:last_name" content="Mahboub Mehboub">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Soukaina Mahboub Mehboub · Ciberseguridad">
+<meta name="twitter:description" content="Ciberseguridad en Reikiavik. 1.er puesto en el Gagnaþon 2026 (Instituto de Estadística de Islandia), punto de acceso falso + detector ML en ESP32, SaaS en producción e infraestructura bastionada.">
+<meta name="twitter:image" content="https://soukaina.lausnanet.is/assets/og.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script>
+/* theme + language preference, before first paint */
+(function(){
+  var d=document.documentElement,s=null;
+  try{s=localStorage.getItem('theme')}catch(e){}
+  d.setAttribute('data-theme', s || (matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'));
+  d.classList.add('js');
+  var here='es',want=null,q=null,paths={"en": "", "is": "is/", "es": "es/", "fr": "fr/"};
+  try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+  if(q&&paths.hasOwnProperty(q)){want=q;try{localStorage.setItem('lang',q)}catch(e){}}
+  else if(here==='en'){
+    try{var ref=document.referrer&&new URL(document.referrer).host===location.host;
+      var p=localStorage.getItem('lang');if(p&&p!=='en'&&paths.hasOwnProperty(p)&&!ref)want=p;}catch(e){}
+  }
+  if(want&&want!==here){location.replace('../'+(paths[want]||'./')+location.hash);}
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Martian+Mono:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Soukaina Mahboub Mehboub", "url": "https://soukaina.lausnanet.is/", "jobTitle": "Ciberseguridad · Reikiavik, Islandia", "address": {"@type": "PostalAddress", "addressLocality": "Reykjavík", "addressCountry": "IS"}, "alumniOf": ["Universitat Politècnica de Catalunya", "Aalto University"], "affiliation": "University of Iceland", "sameAs": ["https://linkedin.com/in/soukainamahboub", "https://github.com/soukainacodes"]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido</a>
+<div class="bg" aria-hidden="true">
+  <canvas class="bg-ar" id="arCanvas"></canvas>
+  <div class="bg-grid"></div>
+  <div class="bg-scan"></div>
+  <div class="bg-glow"></div>
+</div>
+<div class="ar-hud" aria-hidden="true">
+  <span class="ar-c ar-tl"></span><span class="ar-c ar-tr"></span>
+  <span class="ar-c ar-bl"></span><span class="ar-c ar-br"></span>
+  <span class="ar-tel ar-tel-bl">PROF <b id="hudDepth">0.00m</b> · ZOOM <b id="hudZoom">1.00×</b></span>
+  <span class="ar-tel ar-tel-br">64.1466°N 21.9426°W</span>
+</div>
+
+<header class="bar" id="top">
+  <a class="brand" href="#top" aria-label="Soukaina Mahboub Mehboub">
+    <span class="brand-p">~/</span>soukaina<span class="brand-c" aria-hidden="true"></span>
+  </a>
+  <p class="bar-sec" aria-hidden="true"><span class="bar-sec-i" id="secIdx">00</span><span class="bar-sec-n" id="secName">whoami</span><span class="bar-pct" id="secPct">0%</span></p>
+  <nav class="bar-nav" id="nav" aria-label="Menú">
+    <ul><li><a href="#gagnathon" data-nav="gagnathon"><span class="nl-i" aria-hidden="true">01</span>Gagnaþon</a></li><li><a href="#projects" data-nav="projects"><span class="nl-i" aria-hidden="true">02</span>Proyectos</a></li><li><a href="#about" data-nav="about"><span class="nl-i" aria-hidden="true">03</span>Sobre mí</a></li><li><a href="#experience" data-nav="experience"><span class="nl-i" aria-hidden="true">04</span>Experiencia</a></li><li><a href="#education" data-nav="education"><span class="nl-i" aria-hidden="true">05</span>Formación</a></li><li><a href="#skills" data-nav="skills"><span class="nl-i" aria-hidden="true">06</span>Habilidades</a></li><li><a href="#contact" data-nav="contact"><span class="nl-i" aria-hidden="true">07</span>Contacto</a></li></ul>
+  </nav>
+  <div class="bar-tools">
+    <ul class="langs" aria-label="Idioma"><li><a href=".././" hreflang="en" lang="en" data-lang="en" title="English">EN</a></li><li><a href="../is/" hreflang="is" lang="is" data-lang="is" title="Íslenska">IS</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es" aria-current="true" title="Español">ES</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr" title="Français">FR</a></li></ul>
+    <button class="theme" id="themeBtn" type="button" aria-label="Cambiar el tema de color" data-dark="Oscuro" data-light="Claro">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle class="th-sun" cx="12" cy="12" r="4.2"/><path class="th-rays" d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/><path class="th-moon" d="M20 14.6A8 8 0 0 1 9.4 4a8 8 0 1 0 10.6 10.6z"/></svg>
+    </button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" data-open="Menú" data-close="Cerrar"><span class="menu-ic" aria-hidden="true"><i></i><i></i></span><span class="vh" id="menuLbl">Menú</span></button>
+  </div>
+  <span class="bar-prog" aria-hidden="true"><i id="progBar"></i></span>
+</header>
+
+<main id="main">
+<section class="hero" id="hero" aria-labelledby="hero-name">
+  <div class="hero-stage" id="heroStage">
+    <div class="hero-copy">
+      <p class="kicker"><span class="k-dot" aria-hidden="true"></span>Ciberseguridad · Reikiavik, Islandia</p>
+      <h1 class="name" id="hero-name"><span class="name-1">Soukaina</span> <span class="name-2">Mahboub Mehboub</span></h1>
+      <p class="pos">Busco prácticas o un puesto junior en ciberseguridad y seguridad informática.</p>
+      <p class="tag">Construyo sistemas y los mido en hardware real y en producción.</p>
+      <div class="ctas">
+        <a class="btn btn--pri" href="#gagnathon">Ver trabajo <span aria-hidden="true">↓</span></a>
+        <a class="btn btn--ghost" href="../assets/Soukaina-CV.pdf" download="Soukaina-Mahboub-Mehboub-CV.pdf" type="application/pdf"><span aria-hidden="true">↧</span> Descargar CV (PDF)</a>
+      </div>
+    </div>
+    <figure class="term ar-card" id="term" data-tilt>
+      <figcaption class="term-bar"><span class="term-led" aria-hidden="true"></span><span>tty1 · soukaina@reykjavik</span><span class="term-sz" aria-hidden="true">AR-HUD</span></figcaption>
+      <div class="term-body">
+        <p class="t-cmd"><span class="t-ps" aria-hidden="true">$</span> <span class="t-in" data-type>whoami --verbose</span></p>
+        <dl class="t-out"><div class="t-row"><dt>usuaria</dt><dd>soukaina</dd></div><div class="t-row"><dt>enfoque</dt><dd>ciberseguridad y seguridad TI</dd></div><div class="t-row"><dt>ciudad</dt><dd>Reikiavik, Islandia</dd></div><div class="t-row"><dt>busca</dt><dd>prácticas / puesto junior en seguridad</dd></div><div class="t-row"><dt>premio</dt><dd>1.er puesto, Gagnaþon 2026</dd></div><div class="t-row"><dt>hora</dt><dd><time id="clock" data-label="hora local">--:--</time> <span class="t-dim">GMT · hora local</span></dd></div></dl>
+        <p class="t-cmd t-last"><span class="t-ps" aria-hidden="true">$</span> <span class="t-caret" aria-hidden="true"></span></p>
+      </div>
+    </figure>
+    <ul class="stats"><li class="stat reveal"><span class="stat-v" data-scramble>1.º</span><span class="stat-l">puesto en el Gagnaþon 2026, Instituto de Estadística de Islandia</span></li><li class="stat reveal"><span class="stat-v" data-scramble>1,00</span><span class="stat-l">precisión y recall en 98 beacons reales (AL-GHUL)</span></li><li class="stat reveal"><span class="stat-v" data-scramble>~35</span><span class="stat-l">contenedores Docker en mi propio servidor bastionado</span></li><li class="stat reveal"><span class="stat-v" data-scramble>5</span><span class="stat-l">idiomas (EN, ES, CA, FR, IS)</span></li></ul>
+  </div>
+  <a class="scroll-cue" href="#gagnathon" aria-hidden="true" tabindex="-1"><span>desliza para sumergirte</span><i></i></a>
+</section>
+
+<section class="sec sec--spot" id="gagnathon" aria-labelledby="gagnathon-h" data-sec="01">
+  <h2 class="sec-h" id="gagnathon-h"><span class="sec-idx" aria-hidden="true">01</span><span class="sec-sl" aria-hidden="true">//</span><span class="sec-t" data-scramble>Gagnaþon 2026</span><span class="sec-rule" aria-hidden="true"></span></h2>
+  <div class="spot card ar-card reveal" data-zoom>
+    <div class="spot-copy">
+      <div class="spot-top">
+        <span class="badge badge--win">1.er puesto · Track 2</span>
+        <span class="spot-eye">Instituto de Estadística de Islandia (Hagstofa Íslands) · noviembre de 2026</span>
+      </div>
+      <h3 class="spot-h">1.er puesto en el Gagnaþon 2026 con Spurðu Hagstofuna.</h3>
+      <p class="spot-sum">Un asistente bilingüe (islandés e inglés) de preguntas y respuestas para el Instituto de Estadística de Islandia. Encuentra las tablas oficiales adecuadas, consulta los datos y responde con las cifras exactas y la tabla de origen. Si los datos no existen, lo indica en lugar de inventar.</p>
+      <ul class="pts"><li>Ejecuté LLM abiertos (Gemma, Qwen) en el superordenador JURECA de Jülich con trabajos SLURM en GPU.</li><li>Creé conjuntos de test congelados y de desarrollo aparte, manteniendo solo los cambios que mejoraban las mediciones.</li><li>Desarrollado en un equipo de dos personas, ganando el 1.er puesto en el Track 2.</li></ul>
+      <figure class="readout spot-log"><figcaption>gagnathon_2026.log</figcaption><dl><div class="ro-row"><dt>Resultado</dt><dd>1.er puesto · Track 2</dd></div><div class="ro-row"><dt>Organiza</dt><dd>Hagstofa Íslands (Estadística de Islandia)</dd></div><div class="ro-row"><dt>Modelos</dt><dd>Gemma, Qwen en JURECA (SLURM GPU)</dd></div><div class="ro-row"><dt>Regla</dt><dd>Solo se queda lo que mide mejor</dd></div></dl></figure>
+    </div>
+    <figure class="spot-media spot-media--empty ar-card" data-tilt><div class="vf" aria-hidden="true"><span class="vf-c vf-tl"></span><span class="vf-c vf-tr"></span><span class="vf-c vf-bl"></span><span class="vf-c vf-br"></span><span class="vf-cross"></span><div class="vf-grid"></div><span class="vf-hud vf-hud-t">CAM_01 · REC · 16:10</span><span class="vf-hud vf-hud-b">GAGNAÞON · HAGSTOFA ÍSLANDS</span></div><div class="vf-center"><svg class="vf-ic" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M4 7h3l2-2h6l2 2h3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z"/><circle cx="12" cy="13" r="3.5"/></svg><p class="vf-tag">ESPACIO PARA FOTO · GAGNAÞON 2026</p><p class="vf-title">Foto del premio próximamente</p><p class="vf-hint">Coloca la imagen en assets/gagnathon-2026.jpg para mostrarla aquí.</p></div></figure>
+  </div>
+</section>
+
+<section class="sec" id="projects" aria-labelledby="projects-h" data-sec="02">
+  <h2 class="sec-h" id="projects-h"><span class="sec-idx" aria-hidden="true">02</span><span class="sec-sl" aria-hidden="true">//</span><span class="sec-t" data-scramble>Proyectos</span><span class="sec-rule" aria-hidden="true"></span></h2>
+  <p class="sec-intro reveal">Hardware real, software en producción e infraestructura propia.</p>
+  <div class="projs"><article class="card proj ar-card reveal proj--feat" id="p-alghul" data-tilt><div class="proj-main"><header class="proj-head"><span class="proj-no" aria-hidden="true">case_01</span><span class="badge badge--sec">Seguridad inalámbrica</span></header><h3 class="proj-name">AL-GHUL vs the Watcher</h3><p class="proj-sub">Punto de acceso WiFi falso y detector con ML</p><p class="proj-ctx">Hardware ESP32-S3 · C / ESP-IDF · Python RandomForest · otoño de 2026</p><p class="proj-sum">Un punto de acceso WiFi falso (evil twin) en un ESP32-S3 frente a “the Watcher”, un detector de aprendizaje automático que lo identifica por su huella de radio. Probado en un laboratorio aislado en casa, sin desautenticación ni interferencias.</p><ul class="pts"><li>Firmware en C con ESP-IDF (captura de radio, canal de control, actualizaciones OTA) más un segundo ESP32 escuchando el aire.</li><li>100% de detección y 0% de falsos positivos durante 6 rondas en vivo mientras el gemelo cambiaba de disfraz.</li><li>Demostré la extracción de secretos en texto plano con el cifrado de flash desactivado y documenté las mitigaciones (cifrado de flash + secure boot).</li></ul><p class="proj-aside">El al-ghul es una criatura del folclore árabe que adopta una forma conocida para atraer a los viajeros.</p></div><div class="proj-side"><figure class="readout meters"><figcaption>watcher.eval · 98 beacons en vivo</figcaption><div class="m-row"><span class="m-k">accuracy</span><span class="m-bar" aria-hidden="true"><i style="--v:100"></i></span><span class="m-v">1,00</span></div><div class="m-row"><span class="m-k">precision</span><span class="m-bar" aria-hidden="true"><i style="--v:100"></i></span><span class="m-v">1,00</span></div><div class="m-row"><span class="m-k">recall</span><span class="m-bar" aria-hidden="true"><i style="--v:100"></i></span><span class="m-v">1,00</span></div><div class="m-row"><span class="m-k">falsos positivos</span><span class="m-bar" aria-hidden="true"><i style="--v:0"></i></span><span class="m-v">0,00</span></div></figure><ul class="tags" aria-label="Tags"><li>ESP32-S3</li><li>C</li><li>ESP-IDF</li><li>Python</li><li>RandomForest</li><li>Evil twin</li></ul></div></article><article class="card proj ar-card reveal" id="p-stimplapp" data-tilt><header class="proj-head"><span class="proj-no" aria-hidden="true">case_02</span><span class="badge badge--live">En producción</span></header><h3 class="proj-name">StimplApp</h3><p class="proj-sub">SaaS multiinquilino</p><p class="proj-ctx">LausnaNet · desarrollado y operado de principio a fin</p><p class="proj-sum">SaaS multiinquilino para el control de asistencia con códigos QR y gestión de personal, desarrollado y operado mediante LausnaNet en mi propio servidor.</p><ul class="pts"><li>Datos aislados por empresa y rol MANAGER limitado a sus propios departamentos.</li><li>CI en GitHub Actions con despliegues automáticos de interfaz (copia de seguridad previa y rollback automático si falla el health check); los cambios en base de datos, autenticación o API requieren revisión manual.</li><li>Generador de notas de versión con LLM, protección contra prompt injection, prevención de fugas de secretos y validación estricta de salida.</li></ul><ul class="tags" aria-label="Tags"><li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Docker</li><li>GitHub Actions</li></ul></article><article class="card proj ar-card reveal" id="p-homelab" data-tilt><header class="proj-head"><span class="proj-no" aria-hidden="true">case_03</span><span class="badge badge--live">Siempre encendido</span></header><h3 class="proj-name">Servidor doméstico bastionado</h3><p class="proj-sub">Infraestructura propia</p><p class="proj-ctx">Raspberry Pi 5 · 16 GB de RAM · 1 TB NVMe · Ubuntu</p><p class="proj-sum">Servidor propio con unos 35 contenedores Docker y 30 servicios systemd, monitorizado y bastionado como un pequeño entorno de producción.</p><ul class="pts"><li>Bastionado: ufw con limitación de SSH, fail2ban, auditd e informes diarios de integridad con AIDE.</li><li>Observabilidad: Prometheus, Grafana, Alertmanager, comprobaciones SMART de discos y watchdog.</li><li>Red y correo: Pi-hole + Unbound DNS con failover keepalived, análisis de flujos Akvorado, proxy inverso con TLS, VPN Tailscale y mailcow de LausnaNet.</li></ul><ul class="tags" aria-label="Tags"><li>Linux</li><li>Docker</li><li>Prometheus</li><li>fail2ban</li><li>AIDE</li><li>DNS</li></ul></article></div>
+  <h3 class="more-h reveal">También he construido</h3>
+  <ul class="more"><li class="more-i reveal"><a href="https://efna.is" rel="noopener" target="_blank" class="more-n">efna.is <span aria-hidden="true">↗</span></a><span class="more-d">Sistema de inventario para escuelas: pedir materiales en islandés sencillo en lugar de formularios.</span></li><li class="more-i reveal"><a href="https://upcommons.upc.edu/entities/publication/3b784391-9b1d-4f94-b9ef-7efaed6805ca" rel="noopener" target="_blank" class="more-n">Preinscripcions 3.0 <span aria-hidden="true">↗</span></a><span class="more-d">Plataforma analítica con metadatos (50.000+ registros, Flask/Angular/R/PostgreSQL, nota 9,7/10).</span></li></ul>
+</section>
+
+<section class="sec" id="about" aria-labelledby="about-h" data-sec="03">
+  <h2 class="sec-h" id="about-h"><span class="sec-idx" aria-hidden="true">03</span><span class="sec-sl" aria-hidden="true">//</span><span class="sec-t" data-scramble>Sobre mí</span><span class="sec-rule" aria-hidden="true"></span></h2>
+  <div class="about">
+    <div class="about-text reveal"><p>Estudié Informática en Barcelona y aprendizaje automático en Helsinki, y ahora vivo en Islandia. Además del máster en ciberseguridad en la Universidad de Islandia, dirijo LausnaNet, donde desarrollo y mantengo software para pequeñas empresas islandesas.</p><p>Disfruto la ingeniería práctica y verificable: detectores con tasas de falsos positivos medidas, despliegues que se revierten solos y explicar lo técnico con claridad a clientes no técnicos.</p></div>
+    <aside class="card about-card ar-card reveal" data-tilt>
+      <p class="card-cap">$ cat huella.txt</p>
+      <dl class="t-out"><div class="t-row"><dt>ciudades</dt><dd>Barcelona · Helsinki · Reikiavik</dd></div><div class="t-row"><dt>enfoque</dt><dd>ciberseguridad, bastionado, detección con ML</dd></div><div class="t-row"><dt>empresa</dt><dd>LausnaNet, desde junio de 2025</dd></div><div class="t-row"><dt>idiomas</dt><dd>inglés, español, catalán, francés, islandés</dd></div></dl>
+      <p class="about-note">A mi empresa le puse un nombre en islandés (LausnaNet) y a mi punto de acceso falso, uno en árabe (AL-GHUL).</p>
+    </aside>
+  </div>
+</section>
+
+<section class="sec" id="experience" aria-labelledby="experience-h" data-sec="04">
+  <h2 class="sec-h" id="experience-h"><span class="sec-idx" aria-hidden="true">04</span><span class="sec-sl" aria-hidden="true">//</span><span class="sec-t" data-scramble>Experiencia</span><span class="sec-rule" aria-hidden="true"></span></h2>
+  <div class="tl" id="timeline"><span class="tl-line" aria-hidden="true"><i id="tlFill"></i></span><ol class="tl-list"><li class="tl-i reveal tl-i--now"><span class="tl-node" aria-hidden="true"></span><p class="tl-date">jun. 2025 → actualidad</p><h3 class="tl-role">Fundadora e ingeniera de software</h3><p class="tl-org">LausnaNet <span class="tl-place">· Selfoss, Islandia</span></p><ul class="pts"><li>Desarrollo software a medida para pequeñas empresas islandesas desde el análisis inicial hasta la producción y el soporte.</li><li>Construí y opero StimplApp (SaaS multiinquilino) y efna.is (inventario escolar).</li><li>Coordino a una becaria de redes sociales a tiempo parcial con GitHub Projects y reuniones semanales.</li></ul></li><li class="tl-i reveal"><span class="tl-node" aria-hidden="true"></span><p class="tl-date">may. 2025 → jun. 2025</p><h3 class="tl-role">Becaria de ingeniería de software</h3><p class="tl-org">Barcelona Diputació, Institut del Teatre <span class="tl-place">· Barcelona, España</span></p><ul class="pts"><li>Lideré una migración de servidores reduciendo el tiempo de inactividad un 60% y desarrollé soluciones fullstack (Java, TypeScript, Node.js) para más de 10.000 usuarios.</li><li>Optimicé una base PostgreSQL con más de 500.000 registros (40% menos tiempo de carga) y lideré la migración a DSpace 7.6 para más de 15.000 objetos culturales.</li></ul></li><li class="tl-i reveal"><span class="tl-node" aria-hidden="true"></span><p class="tl-date">oct. 2022 → may. 2025</p><h3 class="tl-role">Becaria de análisis de datos</h3><p class="tl-org">Stripe <span class="tl-place">· En remoto, Barcelona</span></p><ul class="pts"><li>Modelado de riesgo en más de 100.000 transacciones (Python, R) y modelos de detección de fraude con un 85% de precisión.</li><li>Paneles automatizados en Tableau y Power BI que redujeron los informes manuales en un 70%.</li></ul></li><li class="tl-i reveal"><span class="tl-node" aria-hidden="true"></span><p class="tl-date">feb. 2022 → nov. 2022</p><h3 class="tl-role">Becaria de informática</h3><p class="tl-org">Universitat Politècnica de Catalunya (UPC) <span class="tl-place">· Barcelona, España</span></p><ul class="pts"><li>Soporte técnico a más de 500 usuarios (95% SLA), Microsoft 365, Active Directory, Windows Server y preparación de equipos.</li></ul></li></ol></div>
+</section>
+
+<section class="sec" id="education" aria-labelledby="education-h" data-sec="05">
+  <h2 class="sec-h" id="education-h"><span class="sec-idx" aria-hidden="true">05</span><span class="sec-sl" aria-hidden="true">//</span><span class="sec-t" data-scramble>Formación</span><span class="sec-rule" aria-hidden="true"></span></h2>
+  <div class="edus"><article class="card edu ar-card reveal edu--now" data-tilt><p class="edu-date">ago. 2026 → actualidad</p><h3 class="edu-deg">Máster en Informática (Ciberseguridad)</h3><p class="edu-school">Universidad de Islandia (Háskóli Íslands) <span class="tl-place">· Reikiavik, Islandia</span></p><p class="edu-detail">Especialidad en ciberseguridad (y Computer Security en la Universidad de Reikiavik)</p></article><article class="card edu ar-card reveal" data-tilt><p class="edu-date">2020 → 2025</p><h3 class="edu-deg">Grado en Ingeniería Informática</h3><p class="edu-school">Universitat Politècnica de Catalunya (UPC BarcelonaTech) <span class="tl-place">· Barcelona, España</span></p><p class="edu-detail">TFG calificado con 9,7/10</p></article><article class="card edu ar-card reveal" data-tilt><p class="edu-date">2022</p><h3 class="edu-deg">Erasmus, Human-Centered Machine Learning</h3><p class="edu-school">Aalto University <span class="tl-place">· Helsinki, Finlandia</span></p></article></div>
+</section>
+
+<section class="sec" id="skills" aria-labelledby="skills-h" data-sec="06">
+  <h2 class="sec-h" id="skills-h"><span class="sec-idx" aria-hidden="true">06</span><span class="sec-sl" aria-hidden="true">//</span><span class="sec-t" data-scramble>Habilidades e idiomas</span><span class="sec-rule" aria-hidden="true"></span></h2>
+  <div class="sk"><div class="sk-row reveal"><h3 class="sk-k">Seguridad y bastionado</h3><ul class="tags" aria-label="Tags"><li>Linux</li><li>ufw</li><li>fail2ban</li><li>auditd</li><li>AIDE</li><li>TLS</li><li>Tailscale</li><li>nmap</li><li>Burp Suite</li><li>OWASP ZAP</li><li>sqlmap</li><li>hashcat</li><li>OpenVAS</li><li>psad</li><li>GreyNoise</li><li>Shodan</li></ul></div><div class="sk-row reveal"><h3 class="sk-k">Ingeniería segura</h3><ul class="tags" aria-label="Tags"><li>protección contra prompt injection</li><li>permisos mínimos</li><li>gestión de secretos</li><li>validación de salidas</li></ul></div><div class="sk-row reveal"><h3 class="sk-k">Programación y embebidos</h3><ul class="tags" aria-label="Tags"><li>Python</li><li>C</li><li>ESP32-S3</li><li>ESP-IDF</li><li>TypeScript</li><li>Java</li><li>SQL</li><li>Bash</li><li>R</li></ul></div><div class="sk-row reveal"><h3 class="sk-k">Infraestructura y web</h3><ul class="tags" aria-label="Tags"><li>Docker</li><li>systemd</li><li>Prometheus</li><li>Grafana</li><li>Next.js</li><li>PostgreSQL</li><li>Prisma</li><li>GitHub Actions</li><li>Microsoft 365</li><li>Active Directory</li><li>Windows Server</li></ul></div></div>
+  <h3 class="more-h reveal">Idiomas</h3>
+  <ul class="lgs"><li class="lg reveal"><span class="lg-n">Inglés</span><span class="lg-bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="lg-l">Nativo</span></li><li class="lg reveal"><span class="lg-n">Español</span><span class="lg-bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="lg-l">Nativo</span></li><li class="lg reveal"><span class="lg-n">Catalán</span><span class="lg-bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="lg-l">Nativo</span></li><li class="lg reveal"><span class="lg-n">Francés</span><span class="lg-bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span class="lg-l">Avanzado (C1)</span></li><li class="lg reveal"><span class="lg-n">Islandés</span><span class="lg-bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span class="lg-l">Avanzado</span></li></ul>
+</section>
+
+<section class="sec sec--contact" id="contact" aria-labelledby="contact-h" data-sec="07">
+  <h2 class="sec-h" id="contact-h"><span class="sec-idx" aria-hidden="true">07</span><span class="sec-sl" aria-hidden="true">//</span><span class="sec-t" data-scramble>Contacto</span><span class="sec-rule" aria-hidden="true"></span></h2>
+  <div class="contact">
+    <div class="contact-copy reveal">
+      <p class="contact-lead">Abierta a prácticas y puestos junior en ciberseguridad y seguridad informática.</p>
+      <p class="contact-close">Si te parece que vale la pena hablar conmigo, estaré encantada de conversar.</p>
+      <a class="btn btn--pri btn--lg" href="../assets/Soukaina-CV.pdf" download="Soukaina-Mahboub-Mehboub-CV.pdf" type="application/pdf"><span aria-hidden="true">↧</span> Descargar CV (PDF)</a>
+      <p class="cv-note">2 páginas, en inglés</p>
+    </div>
+    <div class="card contact-card ar-card reveal" data-tilt>
+      <p class="card-cap">$ contact --soukaina</p>
+      <dl class="c-list">
+        <div class="c-row"><dt>email</dt><dd><a class="js-mail" href="#contact" data-u="ms.buobham.aniakuos" data-d="moc.liamg">soukaina.mahboub.sm [arroba] gmail [punto] com</a></dd></div>
+        <div class="c-row"><dt>teléfono</dt><dd><a href="tel:+3547679796">(+354) 767 9796</a></dd></div>
+        <div class="c-row"><dt>linkedin</dt><dd><a href="https://linkedin.com/in/soukainamahboub" rel="noopener me" target="_blank">linkedin.com/in/soukainamahboub</a></dd></div>
+        <div class="c-row"><dt>github</dt><dd><a href="https://github.com/soukainacodes" rel="noopener me" target="_blank">github.com/soukainacodes</a></dd></div>
+        <div class="c-row"><dt>ciudad</dt><dd>Reikiavik, Islandia</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <p><span class="t-ps" aria-hidden="true">$</span> exit 0</p>
+  <p>© 2026 Soukaina Mahboub Mehboub · Web estática. Sin cookies ni rastreadores. · Actualizado en diciembre de 2026</p>
+  <p><a href="#top">Volver arriba <span aria-hidden="true">↑</span></a></p>
+</footer>
+<script src="../assets/site.js?v=4" defer></script>
+</body>
+</html>

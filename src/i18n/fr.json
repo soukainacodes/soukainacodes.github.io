@@ -1,0 +1,266 @@
+{
+  "lang": "fr",
+  "locale": "fr_FR",
+  "path": "fr/",
+  "meta": {
+    "title": "Soukaina Mahboub Mehboub · Cybersécurité",
+    "description": "Étudiante en master de cybersécurité à l'Université d'Islande, 1re place au Gagnaþon 2026. Je cherche un stage ou un poste junior en cybersécurité.",
+    "og_title": "Soukaina Mahboub Mehboub · Cybersécurité",
+    "og_description": "Cybersécurité à Reykjavik. 1re place au Gagnaþon 2026 (Institut statistique d'Islande), point d'accès pirate & détecteur ML sur ESP32, SaaS en production et infrastructure durcie."
+  },
+  "ui": {
+    "skip": "Aller au contenu",
+    "menu": "Menu",
+    "close": "Fermer",
+    "theme": "Changer le thème de couleur",
+    "theme_dark": "Sombre",
+    "theme_light": "Clair",
+    "language": "Langue",
+    "download_cv": "Télécharger le CV (PDF)",
+    "cv_note": "2 pages, en anglais",
+    "scroll": "défiler pour zoomer",
+    "section": "section",
+    "back_top": "Haut de page",
+    "local_time": "heure locale",
+    "hud_depth": "PROF"
+  },
+  "nav": {
+    "gagnathon": "Gagnaþon",
+    "projects": "Projets",
+    "about": "À propos",
+    "experience": "Expérience",
+    "education": "Formation",
+    "skills": "Compétences",
+    "contact": "Contact"
+  },
+  "hero": {
+    "kicker": "Cybersécurité · Reykjavik, Islande",
+    "positioning": "Je cherche un stage ou un poste junior en cybersécurité et sécurité informatique.",
+    "tagline": "Je construis des systèmes et je les mesure sur du vrai matériel et en production.",
+    "cta_projects": "Voir mes travaux",
+    "terminal_title": "soukaina@reykjavik",
+    "status": [
+      ["user", "soukaina"],
+      ["focus", "cybersécurité et sécurité IT"],
+      ["ville", "Reykjavik, Islande"],
+      ["cherche", "stage / poste junior en sécurité"],
+      ["prix", "1re place, Gagnaþon 2026"]
+    ],
+    "status_time_key": "heure",
+    "stats": [
+      ["1re", "place au Gagnaþon 2026, Institut statistique d'Islande"],
+      ["1,00", "précision et rappel sur 98 balises réelles (AL-GHUL)"],
+      ["~35", "conteneurs Docker sur mon propre serveur durci"],
+      ["5", "langues (EN, ES, CA, FR, IS)"]
+    ]
+  },
+  "gagnathon": {
+    "title": "Gagnaþon 2026",
+    "badge": "1re place · Track 2",
+    "eyebrow": "Institut statistique d'Islande (Hagstofa Íslands) · novembre 2026",
+    "headline": "1re place au Gagnaþon 2026 avec Spurðu Hagstofuna.",
+    "summary": "Un assistant bilingue (islandais et anglais) de questions-réponses pour l'Institut statistique d'Islande. Il identifie les bonnes tables officielles, interroge les données et répond avec les chiffres exacts et la table source. Quand les données n'existent pas, il le dit au lieu de deviner.",
+    "points": [
+      "Exécution de LLM ouverts (Gemma, Qwen) sur le supercalculateur JURECA à Jülich via des tâches SLURM sur GPU.",
+      "Jeux de test figés et jeu de développement séparé, en ne gardant que les améliorations mesurées.",
+      "Réalisé en binôme, 1re place dans le Track 2."
+    ],
+    "facts": [
+      ["Résultat", "1re place · Track 2"],
+      ["Hôte", "Hagstofa Íslands (Statistique d'Islande)"],
+      ["Modèles", "Gemma, Qwen sur JURECA (SLURM GPU)"],
+      ["Règle", "Ne garder que ce qui mesure mieux"]
+    ],
+    "photo_tag": "EMPLACEMENT PHOTO · GAGNAÞON 2026",
+    "photo_title": "Photo de la victoire à venir",
+    "photo_hint": "Ajoutez l'image dans assets/gagnathon-2026.jpg pour l'afficher ici.",
+    "photo_alt": "Soukaina remportant la 1re place au Gagnaþon 2026 de l'Institut statistique d'Islande"
+  },
+  "projects": {
+    "title": "Projets",
+    "intro": "Vrai matériel, logiciels en production et infrastructure auto-hébergée.",
+    "items": [
+      {
+        "id": "alghul",
+        "featured": true,
+        "name": "AL-GHUL vs the Watcher",
+        "subtitle": "Point d'accès WiFi pirate et détecteur par ML",
+        "badge": "Sécurité sans fil",
+        "badge_kind": "sec",
+        "context": "Matériel ESP32-S3 · C / ESP-IDF · Python RandomForest · automne 2026",
+        "summary": "Un faux point d'accès WiFi (evil twin) sur ESP32-S3 face à « the Watcher », un détecteur par apprentissage automatique qui le repère par son empreinte radio. Testé dans un laboratoire isolé à la maison, sans désauthentification ni brouillage.",
+        "points": [
+          "Firmware en C avec ESP-IDF (capture radio, canal de contrôle, mises à jour OTA) plus un second ESP32 à l'écoute.",
+          "100 % de détection et 0 % de faux positifs sur 6 manches en direct pendant que le jumeau changeait de déguisement.",
+          "Démonstration d'extraction de secrets en clair sans chiffrement flash, avec parades (chiffrement flash + secure boot)."
+        ],
+        "meters_title": "watcher.eval · 98 balises en direct",
+        "meters": [
+          ["accuracy", "1,00", 100],
+          ["precision", "1,00", 100],
+          ["recall", "1,00", 100],
+          ["faux positifs", "0,00", 0]
+        ],
+        "aside": "L'al-ghul vient du folklore arabe : une créature qui prend une forme familière pour attirer les voyageurs.",
+        "tags": ["ESP32-S3", "C", "ESP-IDF", "Python", "RandomForest", "Evil twin"]
+      },
+      {
+        "id": "stimplapp",
+        "name": "StimplApp",
+        "subtitle": "SaaS multi-locataire",
+        "badge": "En production",
+        "badge_kind": "live",
+        "context": "LausnaNet · conçu et exploité de bout en bout",
+        "summary": "SaaS multi-locataire de pointage par QR code et de gestion du personnel, conçu et exploité via LausnaNet sur mon propre serveur.",
+        "points": [
+          "Données isolées par entreprise et rôle MANAGER limité aux services concernés.",
+          "CI GitHub Actions avec déploiements automatiques de l'interface (sauvegarde base préalable et retour arrière automatique si le contrôle de santé échoue) ; base, auth et API soumis à relecture.",
+          "Générateur de notes de version par LLM avec garde-fous contre l'injection de prompt, protection des secrets et validation stricte."
+        ],
+        "tags": ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Docker", "GitHub Actions"]
+      },
+      {
+        "id": "homelab",
+        "name": "Serveur maison durci",
+        "subtitle": "Infrastructure auto-hébergée",
+        "badge": "Toujours allumé",
+        "badge_kind": "live",
+        "context": "Raspberry Pi 5 · 16 Go RAM · 1 To NVMe · Ubuntu",
+        "summary": "Serveur personnel hébergeant environ 35 conteneurs Docker et 30 services systemd, supervisé et durci comme un petit système de production.",
+        "points": [
+          "Durcissement : ufw avec limitation SSH, fail2ban, auditd et rapports quotidiens d'intégrité AIDE.",
+          "Supervision : Prometheus, Grafana, Alertmanager, surveillance SMART des disques et watchdog.",
+          "Réseau et messagerie : Pi-hole + Unbound DNS avec bascule keepalived, analyse de flux Akvorado, reverse proxy TLS, VPN Tailscale et mailcow LausnaNet."
+        ],
+        "tags": ["Linux", "Docker", "Prometheus", "fail2ban", "AIDE", "DNS"]
+      }
+    ],
+    "more_title": "Également construit",
+    "more": [
+      ["efna.is", "Système d'inventaire pour écoles : demander des fournitures en islandais simple plutôt que par formulaires.", "https://efna.is"],
+      ["Preinscripcions 3.0", "Plateforme d'analyse par métadonnées (50 000+ dossiers, Flask/Angular/R/PostgreSQL, note 9,7/10).", "https://upcommons.upc.edu/entities/publication/3b784391-9b1d-4f94-b9ef-7efaed6805ca"]
+    ]
+  },
+  "about": {
+    "title": "À propos",
+    "paras": [
+      "J'ai étudié l'informatique à Barcelone et l'apprentissage automatique à Helsinki, et je vis aujourd'hui en Islande. En parallèle de mon master en cybersécurité à l'Université d'Islande, je dirige LausnaNet, où je conçois et exploite des logiciels pour de petites entreprises islandaises.",
+      "J'apprécie l'ingénierie concrète et vérifiable : détecteurs à taux de faux positifs mesuré, déploiements réversibles automatiquement et explications claires pour des clients non techniques."
+    ],
+    "card_title": "empreinte",
+    "card": [
+      ["villes", "Barcelone · Helsinki · Reykjavik"],
+      ["focus", "cybersécurité, durcissement, détection par ML"],
+      ["entreprise", "LausnaNet, depuis juin 2025"],
+      ["langues", "anglais, espagnol, catalan, français, islandais"]
+    ],
+    "card_note": "J'ai donné à mon entreprise un nom islandais (LausnaNet) et à mon point d'accès pirate un nom arabe (AL-GHUL)."
+  },
+  "experience": {
+    "title": "Expérience",
+    "items": [
+      {
+        "role": "Fondatrice et ingénieure logiciel",
+        "org": "LausnaNet",
+        "place": "Selfoss, Islande",
+        "dates": "juin 2025 → aujourd'hui",
+        "current": true,
+        "points": [
+          "Logiciels sur mesure pour de petites entreprises islandaises, de l'analyse des besoins jusqu'à la production et au support.",
+          "Conception et exploitation de StimplApp (SaaS multi-locataire) et efna.is (inventaire scolaire).",
+          "Encadrement d'une stagiaire à temps partiel en réseaux sociaux via GitHub Projects et points hebdomadaires."
+        ]
+      },
+      {
+        "role": "Stagiaire en ingénierie logicielle",
+        "org": "Barcelona Diputació, Institut del Teatre",
+        "place": "Barcelone, Espagne",
+        "dates": "mai 2025 → juin 2025",
+        "points": [
+          "Migration de serveurs réduisant les temps d'arrêt de 60 % et développement fullstack (Java, TypeScript, Node.js) pour plus de 10 000 utilisateurs.",
+          "Optimisation d'une base PostgreSQL de 500 000+ enregistrements (temps de chargement réduits de 40 %) et migration DSpace 7.6 pour 15 000+ objets culturels."
+        ]
+      },
+      {
+        "role": "Stagiaire analyste de données",
+        "org": "Stripe",
+        "place": "À distance, Barcelone",
+        "dates": "oct. 2022 → mai 2025",
+        "points": [
+          "Modélisation du risque sur 100 000+ transactions (Python, R) et modèles de détection de fraude à 85 % de précision.",
+          "Tableaux de bord automatisés sous Tableau et Power BI réduisant le reporting manuel de 70 %."
+        ]
+      },
+      {
+        "role": "Stagiaire en informatique",
+        "org": "Université polytechnique de Catalogne (UPC)",
+        "place": "Barcelone, Espagne",
+        "dates": "févr. 2022 → nov. 2022",
+        "points": [
+          "Support technique pour 500+ utilisateurs (95 % SLA), Microsoft 365, Active Directory, Windows Server et préparation des postes."
+        ]
+      }
+    ]
+  },
+  "education": {
+    "title": "Formation",
+    "items": [
+      {
+        "degree": "Master en informatique (cybersécurité)",
+        "school": "Université d'Islande (Háskóli Íslands)",
+        "place": "Reykjavik, Islande",
+        "dates": "août 2026 → aujourd'hui",
+        "current": true,
+        "detail": "Spécialité cybersécurité (et Computer Security à l'Université de Reykjavik)"
+      },
+      {
+        "degree": "Licence (BSc) en informatique",
+        "school": "Université polytechnique de Catalogne (UPC BarcelonaTech)",
+        "place": "Barcelone, Espagne",
+        "dates": "2020 → 2025",
+        "detail": "Mémoire noté 9,7/10"
+      },
+      {
+        "degree": "Échange Erasmus, Human-Centered Machine Learning",
+        "school": "Aalto University",
+        "place": "Helsinki, Finlande",
+        "dates": "2022"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Compétences et langues",
+    "groups": [
+      ["Sécurité et durcissement", ["Linux", "ufw", "fail2ban", "auditd", "AIDE", "TLS", "Tailscale", "nmap", "Burp Suite", "OWASP ZAP", "sqlmap", "hashcat", "OpenVAS", "psad", "GreyNoise", "Shodan"]],
+      ["Ingénierie sécurisée", ["garde-fous injection de prompt", "permissions minimales", "gestion des secrets", "validation des sorties"]],
+      ["Programmation et embarqué", ["Python", "C", "ESP32-S3", "ESP-IDF", "TypeScript", "Java", "SQL", "Bash", "R"]],
+      ["Infrastructure et web", ["Docker", "systemd", "Prometheus", "Grafana", "Next.js", "PostgreSQL", "Prisma", "GitHub Actions", "Microsoft 365", "Active Directory", "Windows Server"]]
+    ]
+  },
+  "languages": {
+    "title": "Langues",
+    "items": [
+      ["Anglais", "Langue maternelle", 5],
+      ["Espagnol", "Langue maternelle", 5],
+      ["Catalan", "Langue maternelle", 5],
+      ["Français", "Avancé (C1)", 4],
+      ["Islandais", "Avancé", 4]
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "Ouverte aux stages et aux postes junior en cybersécurité et sécurité informatique.",
+    "closing": "Si mon profil vous semble valoir une conversation, j'en serais ravie.",
+    "email": "email",
+    "phone": "téléphone",
+    "linkedin": "linkedin",
+    "github": "github",
+    "location": "ville",
+    "location_value": "Reykjavik, Islande",
+    "noscript_email": "soukaina.mahboub.sm [arobase] gmail [point] com"
+  },
+  "footer": {
+    "line": "Site statique. Sans cookies ni traceurs.",
+    "updated": "Mis à jour en décembre 2026"
+  }
+}

@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="is">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soukaina Mahboub Mehboub · Netöryggi</title>
+<meta name="description" content="MSc-nemi í netöryggi við Háskóla Íslands, sigurvegari Gagnaþons 2026. Leita að starfsnámi eða byrjendastarfi í netöryggi og upplýsingaöryggi.">
+<meta name="author" content="Soukaina Mahboub Mehboub">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#07090b" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2f4f1" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://soukaina.lausnanet.is/is/">
+<link rel="alternate" hreflang="en" href="https://soukaina.lausnanet.is/"><link rel="alternate" hreflang="is" href="https://soukaina.lausnanet.is/is/"><link rel="alternate" hreflang="es" href="https://soukaina.lausnanet.is/es/"><link rel="alternate" hreflang="fr" href="https://soukaina.lausnanet.is/fr/"><link rel="alternate" hreflang="x-default" href="https://soukaina.lausnanet.is/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Soukaina Mahboub Mehboub">
+<meta property="og:title" content="Soukaina Mahboub Mehboub · Netöryggi">
+<meta property="og:description" content="Netöryggi í Reykjavík. 1. sæti í Gagnaþoni Hagstofu Íslands 2026, falskur aðgangspunktur og vélnámsgreinir á ESP32, SaaS í rekstri og hertir innviðir.">
+<meta property="og:url" content="https://soukaina.lausnanet.is/is/">
+<meta property="og:image" content="https://soukaina.lausnanet.is/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Soukaina Mahboub Mehboub, cybersecurity">
+<meta property="og:locale" content="is_IS">
+<meta property="og:locale:alternate" content="en_GB"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR">
+<meta property="profile:first_name" content="Soukaina">
+<meta property="profile:last_name" content="Mahboub Mehboub">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Soukaina Mahboub Mehboub · Netöryggi">
+<meta name="twitter:description" content="Netöryggi í Reykjavík. 1. sæti í Gagnaþoni Hagstofu Íslands 2026, falskur aðgangspunktur og vélnámsgreinir á ESP32, SaaS í rekstri og hertir innviðir.">
+<meta name="twitter:image" content="https://soukaina.lausnanet.is/assets/og.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script>
+/* theme + language preference, before first paint */
+(function(){
+  var d=document.documentElement,s=null;
+  try{s=localStorage.getItem('theme')}catch(e){}
+  d.setAttribute('data-theme', s || (matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'));
+  d.classList.add('js');
+  var here='is',want=null,q=null,paths={"en": "", "is": "is/", "es": "es/", "fr": "fr/"};
+  try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+  if(q&&paths.hasOwnProperty(q)){want=q;try{localStorage.setItem('lang',q)}catch(e){}}
+  else if(here==='en'){
+    try{var ref=document.referrer&&new URL(document.referrer).host===location.host;
+      var p=localStorage.getItem('lang');if(p&&p!=='en'&&paths.hasOwnProperty(p)&&!ref)want=p;}catch(e){}
+  }
+  if(want&&want!==here){location.replace('../'+(paths[want]||'./')+location.hash);}
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Martian+Mono:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Soukaina Mahboub Mehboub", "url": "https://soukaina.lausnanet.is/", "jobTitle": "Netöryggi · Reykjavík, Ísland", "address": {"@type": "PostalAddress", "addressLocality": "Reykjavík", "addressCountry": "IS"}, "alumniOf": ["Universitat Politècnica de Catalunya", "Aalto University"], "affiliation": "University of Iceland", "sameAs": ["https://linkedin.com/in/soukainamahboub", "https://github.com/soukainacodes"]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Fara beint í efni</a>
+<div class="bg" aria-hidden="true">
+  <canvas class="bg-ar" id="arCanvas"></canvas>
+  <div class="bg-grid"></div>
+  <div class="bg-scan"></div>
+  <div class="bg-glow"></div>
+</div>
+<div class="ar-hud" aria-hidden="true">
+  <span class="ar-c ar-tl"></span><span class="ar-c ar-tr"></span>
+  <span class="ar-c ar-bl"></span><span class="ar-c ar-br"></span>
+  <span class="ar-tel ar-tel-bl">DÝPT <b id="hudDepth">0.00m</b> · ZOOM <b id="hudZoom">1.00×</b></span>
+  <span class="ar-tel ar-tel-br">64.1466°N 21.9426°W</span>
+</div>
+
+<header class="bar" id="top">
+  <a class="brand" href="#top" aria-label="Soukaina Mahboub Mehboub">
+    <span class="brand-p">~/</span>soukaina<span class="brand-c" aria-hidden="true"></span>
+  </a>
+  <p class="bar-sec" aria-hidden="true"><span class="bar-sec-i" id="secIdx">00</span><span class="bar-sec-n" id="secName">whoami</span><span class="bar-pct" id="secPct">0%</span></p>
+  <nav class="bar-nav" id="nav" aria-label="Valmynd">
+    <ul><li><a href="#gagnathon" data-nav="gagnathon"><span class="nl-i" aria-hidden="true">01</span>Gagnaþon</a></li><li><a href="#projects" data-nav="projects"><span class="nl-i" aria-hidden="true">02</span>Verkefni</a></li><li><a href="#about" data-nav="about"><span class="nl-i" aria-hidden="true">03</span>Um mig</a></li><li><a href="#experience" data-nav="experience"><span class="nl-i" aria-hidden="true">04</span>Reynsla</a></li><li><a href="#education" data-nav="education"><span class="nl-i" aria-hidden="true">05</span>Menntun</a></li><li><a href="#skills" data-nav="skills"><span class="nl-i" aria-hidden="true">06</span>Færni</a></li><li><a href="#contact" data-nav="contact"><span class="nl-i" aria-hidden="true">07</span>Hafa samband</a></li></ul>
+  </nav>
+  <div class="bar-tools">
+    <ul class="langs" aria-label="Tungumál"><li><a href=".././" hreflang="en" lang="en" data-lang="en" title="English">EN</a></li><li><a href="../is/" hreflang="is" lang="is" data-lang="is" aria-current="true" title="Íslenska">IS</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es" title="Español">ES</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr" title="Français">FR</a></li></ul>
+    <button class="theme" id="themeBtn" type="button" aria-label="Skipta um litaþema" data-dark="Dökkt" data-light="Ljóst">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle class="th-sun" cx="12" cy="12" r="4.2"/><path class="th-rays" d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/><path class="th-moon" d="M20 14.6A8 8 0 0 1 9.4 4a8 8 0 1 0 10.6 10.6z"/></svg>
+    </button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" data-open="Valmynd" data-close="Loka"><span class="menu-ic" aria-hidden="true"><i></i><i></i></span><span class="vh" id="menuLbl">Valmynd</span></button>
+  </div>
+  <span class="bar-prog" aria-hidden="true"><i id="progBar"></i></span>
+</header>
+
+<main id="main">
+<section class="hero" id="hero" aria-labelledby="hero-name">
+  <div class="hero-stage" id="heroStage">
+    <div class="hero-copy">
+      <p class="kicker"><span class="k-dot" aria-hidden="true"></span>Netöryggi · Reykjavík, Ísland</p>
+      <h1 class="name" id="hero-name"><span class="name-1">Soukaina</span> <span class="name-2">Mahboub Mehboub</span></h1>
+      <p class="pos">Leita að starfsnámi eða byrjendastarfi í netöryggi og upplýsingaöryggi.</p>
+      <p class="tag">Ég smíða kerfi og mæli þau á raunverulegum vélbúnaði og í rekstri.</p>
+      <div class="ctas">
+        <a class="btn btn--pri" href="#gagnathon">Skoða verk <span aria-hidden="true">↓</span></a>
+        <a class="btn btn--ghost" href="../assets/Soukaina-CV.pdf" download="Soukaina-Mahboub-Mehboub-CV.pdf" type="application/pdf"><span aria-hidden="true">↧</span> Sækja ferilskrá (PDF)</a>
+      </div>
+    </div>
+    <figure class="term ar-card" id="term" data-tilt>
+      <figcaption class="term-bar"><span class="term-led" aria-hidden="true"></span><span>tty1 · soukaina@reykjavik</span><span class="term-sz" aria-hidden="true">AR-HUD</span></figcaption>
+      <div class="term-body">
+        <p class="t-cmd"><span class="t-ps" aria-hidden="true">$</span> <span class="t-in" data-type>whoami --verbose</span></p>
+        <dl class="t-out"><div class="t-row"><dt>notandi</dt><dd>soukaina</dd></div><div class="t-row"><dt>áhersla</dt><dd>netöryggi og upplýsingaöryggi</dd></div><div class="t-row"><dt>staður</dt><dd>Reykjavík, Ísland</dd></div><div class="t-row"><dt>leitar</dt><dd>starfsnám / byrjendastarf í öryggi</dd></div><div class="t-row"><dt>verðlaun</dt><dd>1. sæti, Gagnaþon 2026</dd></div><div class="t-row"><dt>klukkan</dt><dd><time id="clock" data-label="staðartími">--:--</time> <span class="t-dim">GMT · staðartími</span></dd></div></dl>
+        <p class="t-cmd t-last"><span class="t-ps" aria-hidden="true">$</span> <span class="t-caret" aria-hidden="true"></span></p>
+      </div>
+    </figure>
+    <ul class="stats"><li class="stat reveal"><span class="stat-v" data-scramble>1.</span><span class="stat-l">sæti í Gagnaþoni Hagstofu Íslands 2026</span></li><li class="stat reveal"><span class="stat-v" data-scramble>1,00</span><span class="stat-l">precision og recall á 98 beacon-merkjum (AL-GHUL)</span></li><li class="stat reveal"><span class="stat-v" data-scramble>~35</span><span class="stat-l">Docker-gámar á eigin hertum netþjóni</span></li><li class="stat reveal"><span class="stat-v" data-scramble>5</span><span class="stat-l">tungumál (EN, ES, CA, FR, IS)</span></li></ul>
+  </div>
+  <a class="scroll-cue" href="#gagnathon" aria-hidden="true" tabindex="-1"><span>skruna til að þysja</span><i></i></a>
+</section>
+
+<section class="sec sec--spot" id="gagnathon" aria-labelledby="gagnathon-h" data-sec="01">
+  <h2 class="sec-h" id="gagnathon-h"><span class="sec-idx" aria-hidden="true">01</span><span class="sec-sl" aria-hidden="true">//</span><span class="sec-t" data-scramble>Gagnaþon 2026</span><span class="sec-rule" aria-hidden="true"></span></h2>
+  <div class="spot card ar-card reveal" data-zoom>
+    <div class="spot-copy">
+      <div class="spot-top">
+        <span class="badge badge--win">1. sæti · Braut 2</span>
+        <span class="spot-eye">Hagstofa Íslands · nóvember 2026</span>
+      </div>
+      <h3 class="spot-h">1. sæti í Gagnaþoni Hagstofu Íslands 2026 með Spurðu Hagstofuna.</h3>
+      <p class="spot-sum">Tvítyngt (íslenska og enska) aðstoðarkerfi sem svarar spurningum um gögn Hagstofu Íslands. Kerfið finnur réttu töflurnar, sækir gögnin og svarar með tölunum og upprunatöflunni. Ef gögnin eru ekki til segir það frá í stað þess að giska.</p>
+      <ul class="pts"><li>Keyrði opin mállíkön (Gemma, Qwen) á JURECA-ofurtölvunni í Jülich með SLURM GPU-verkum.</li><li>Bjó til frosin prófunarsett og sérstakt þróunarsett og hélt aðeins breytingum sem mældust betur.</li><li>Unnið í tveggja manna teymi og hlaut 1. sæti í Braut 2.</li></ul>
+      <figure class="readout spot-log"><figcaption>gagnathon_2026.log</figcaption><dl><div class="ro-row"><dt>Niðurstaða</dt><dd>1. sæti · Braut 2</dd></div><div class="ro-row"><dt>Haldið af</dt><dd>Hagstofa Íslands</dd></div><div class="ro-row"><dt>Líkön</dt><dd>Gemma, Qwen á JURECA (SLURM GPU)</dd></div><div class="ro-row"><dt>Regla</dt><dd>Halda aðeins því sem mælist betur</dd></div></dl></figure>
+    </div>
+    <figure class="spot-media spot-media--empty ar-card" data-tilt><div class="vf" aria-hidden="true"><span class="vf-c vf-tl"></span><span class="vf-c vf-tr"></span><span class="vf-c vf-bl"></span><span class="vf-c vf-br"></span><span class="vf-cross"></span><div class="vf-grid"></div><span class="vf-hud vf-hud-t">CAM_01 · REC · 16:10</span><span class="vf-hud vf-hud-b">GAGNAÞON · HAGSTOFA ÍSLANDS</span></div><div class="vf-center"><svg class="vf-ic" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M4 7h3l2-2h6l2 2h3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z"/><circle cx="12" cy="13" r="3.5"/></svg><p class="vf-tag">MYNDAPLÁSS · GAGNAÞON 2026</p><p class="vf-title">Sigurmynd kemur hér</p><p class="vf-hint">Settu mynd í assets/gagnathon-2026.jpg til að birta hana hér.</p></div></figure>
+  </div>
+</section>
+
+<section class="sec" id="projects" aria-labelledby="projects-h" data-sec="02">
+  <h2 class="sec-h" id="projects-h"><span class="sec-idx" aria-hidden="true">02</span><span class="sec-sl" aria-hidden="true">//</span><span class="sec-t" data-scramble>Verkefni</span><span class="sec-rule" aria-hidden="true"></span></h2>
+  <p class="sec-intro reveal">Raunverulegur vélbúnaður, hugbúnaður í rekstri og eigin hertir innviðir.</p>
+  <div class="projs"><article class="card proj ar-card reveal proj--feat" id="p-alghul" data-tilt><div class="proj-main"><header class="proj-head"><span class="proj-no" aria-hidden="true">case_01</span><span class="badge badge--sec">Þráðlaust öryggi</span></header><h3 class="proj-name">AL-GHUL vs the Watcher</h3><p class="proj-sub">Falskur WiFi-aðgangspunktur og vélnámsgreinir</p><p class="proj-ctx">ESP32-S3 vélbúnaður · C / ESP-IDF · Python RandomForest · haust 2026</p><p class="proj-sum">Falskur WiFi-aðgangspunktur (evil twin) á ESP32-S3 á móti „the Watcher“, vélnámsgreini sem þekkir falska punktinn á útvarpsfingrafari. Prófað í einangruðu tilraunaumhverfi heima, án deauthentication og án truflunarmerkja.</p><ul class="pts"><li>Fastbúnaður í C með ESP-IDF (útvarpsupptaka, stjórnrás, OTA-uppfærslur) og annar ESP32 sem hlustar á loftið.</li><li>100% greining og 0% falskar viðvaranir í 6 lotum í beinni þegar tvíburinn skipti um dulargervi.</li><li>Sýndi fram á lestur leyndarmála í hreinum texta ef flash-dulkóðun er óvirk, ásamt mótvægi með flash-dulkóðun og secure boot.</li></ul><p class="proj-aside">Al-ghul er vera úr arabískum þjóðsögum sem tekur á sig kunnuglega mynd til að lokka ferðalanga.</p></div><div class="proj-side"><figure class="readout meters"><figcaption>watcher.eval · 98 beacon-merki í beinni</figcaption><div class="m-row"><span class="m-k">accuracy</span><span class="m-bar" aria-hidden="true"><i style="--v:100"></i></span><span class="m-v">1,00</span></div><div class="m-row"><span class="m-k">precision</span><span class="m-bar" aria-hidden="true"><i style="--v:100"></i></span><span class="m-v">1,00</span></div><div class="m-row"><span class="m-k">recall</span><span class="m-bar" aria-hidden="true"><i style="--v:100"></i></span><span class="m-v">1,00</span></div><div class="m-row"><span class="m-k">falskar viðvaranir</span><span class="m-bar" aria-hidden="true"><i style="--v:0"></i></span><span class="m-v">0,00</span></div></figure><ul class="tags" aria-label="Tags"><li>ESP32-S3</li><li>C</li><li>ESP-IDF</li><li>Python</li><li>RandomForest</li><li>Evil twin</li></ul></div></article><article class="card proj ar-card reveal" id="p-stimplapp" data-tilt><header class="proj-head"><span class="proj-no" aria-hidden="true">case_02</span><span class="badge badge--live">Í rekstri</span></header><h3 class="proj-name">StimplApp</h3><p class="proj-sub">Fjölleigjenda SaaS-kerfi</p><p class="proj-ctx">LausnaNet · smíðað og rekið frá upphafi til enda</p><p class="proj-sum">Fjölleigjenda SaaS-kerfi fyrir stimpilklukku með QR-kóðum og starfsmannastjórnun, smíðað og rekið í gegnum LausnaNet á mínum eigin netþjóni.</p><ul class="pts"><li>Aðskilin gögn hvers fyrirtækis og MANAGER-heimildir takmarkaðar við eigin deildir.</li><li>GitHub Actions CI með sjálfvirkum viðmótsútgáfum (afrit af gagnagrunni fyrst og afturköllun ef heilsuprófun bregst); breytingar á gagnagrunni, auðkenningu og API fara í handvirka yfirferð.</li><li>Útgáfuskýrslur með mállíkani með vörnum gegn prompt injection, leyndarmálavörn og strangri sannprófun.</li></ul><ul class="tags" aria-label="Tags"><li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Docker</li><li>GitHub Actions</li></ul></article><article class="card proj ar-card reveal" id="p-homelab" data-tilt><header class="proj-head"><span class="proj-no" aria-hidden="true">case_03</span><span class="badge badge--live">Alltaf í gangi</span></header><h3 class="proj-name">Hertur netþjónn heima</h3><p class="proj-sub">Eigin innviðir</p><p class="proj-ctx">Raspberry Pi 5 · 16 GB vinnsluminni · 1 TB NVMe · Ubuntu</p><p class="proj-sum">Eigin netþjónn með um 35 Docker-gáma og 30 systemd-þjónustur, vaktaður og hertur eins og lítið rekstrarumhverfi.</p><ul class="pts"><li>Herðing: ufw með SSH-takmörkun, fail2ban, auditd og daglegar AIDE-heilleikaskýrslur.</li><li>Vöktun: Prometheus, Grafana, Alertmanager, SMART-diskavöktun og watchdog.</li><li>Net og póstur: Pi-hole + Unbound DNS með keepalived, Akvorado flæðigreining, TLS reverse proxy, Tailscale VPN og LausnaNet mailcow.</li></ul><ul class="tags" aria-label="Tags"><li>Linux</li><li>Docker</li><li>Prometheus</li><li>fail2ban</li><li>AIDE</li><li>DNS</li></ul></article></div>
+  <h3 class="more-h reveal">Einnig smíðað</h3>
+  <ul class="more"><li class="more-i reveal"><a href="https://efna.is" rel="noopener" target="_blank" class="more-n">efna.is <span aria-hidden="true">↗</span></a><span class="more-d">Birgðakerfi fyrir skóla: pantaðu vörur á einfaldri íslensku í stað eyðublaða.</span></li><li class="more-i reveal"><a href="https://upcommons.upc.edu/entities/publication/3b784391-9b1d-4f94-b9ef-7efaed6805ca" rel="noopener" target="_blank" class="more-n">Preinscripcions 3.0 <span aria-hidden="true">↗</span></a><span class="more-d">Greiningarvettvangur (50.000+ færslur, Flask/Angular/R/PostgreSQL, einkunn 9,7/10).</span></li></ul>
+</section>
+
+<section class="sec" id="about" aria-labelledby="about-h" data-sec="03">
+  <h2 class="sec-h" id="about-h"><span class="sec-idx" aria-hidden="true">03</span><span class="sec-sl" aria-hidden="true">//</span><span class="sec-t" data-scramble>Um mig</span><span class="sec-rule" aria-hidden="true"></span></h2>
+  <div class="about">
+    <div class="about-text reveal"><p>Ég lærði tölvunarfræði í Barcelona og vélnám í Helsinki og bý nú á Íslandi. Samhliða MSc-námi í netöryggi við Háskóla Íslands rek ég LausnaNet, þar sem ég smíða og rek hugbúnað fyrir lítil íslensk fyrirtæki.</p><p>Mér líkar best hagnýt og sannreynanleg vinna: greinar með mældu hlutfalli falskra viðvarana, útgáfur sem draga sig örugglega til baka og að útskýra tæknileg atriði á einföldu máli.</p></div>
+    <aside class="card about-card ar-card reveal" data-tilt>
+      <p class="card-cap">$ cat fingrafar.txt</p>
+      <dl class="t-out"><div class="t-row"><dt>borgir</dt><dd>Barcelona · Helsinki · Reykjavík</dd></div><div class="t-row"><dt>áhersla</dt><dd>netöryggi, herðing, greining með vélnámi</dd></div><div class="t-row"><dt>fyrirtæki</dt><dd>LausnaNet, frá júní 2025</dd></div><div class="t-row"><dt>tungumál</dt><dd>enska, spænska, katalónska, franska, íslenska</dd></div></dl>
+      <p class="about-note">Ég nefndi fyrirtækið mitt á íslensku (LausnaNet) og falska aðgangspunktinn minn á arabísku (AL-GHUL).</p>
+    </aside>
+  </div>
+</section>
+
+<section class="sec" id="experience" aria-labelledby="experience-h" data-sec="04">
+  <h2 class="sec-h" id="experience-h"><span class="sec-idx" aria-hidden="true">04</span><span class="sec-sl" aria-hidden="true">//</span><span class="sec-t" data-scramble>Reynsla</span><span class="sec-rule" aria-hidden="true"></span></h2>
+  <div class="tl" id="timeline"><span class="tl-line" aria-hidden="true"><i id="tlFill"></i></span><ol class="tl-list"><li class="tl-i reveal tl-i--now"><span class="tl-node" aria-hidden="true"></span><p class="tl-date">jún. 2025 → nú</p><h3 class="tl-role">Stofnandi og hugbúnaðarverkfræðingur</h3><p class="tl-org">LausnaNet <span class="tl-place">· Selfoss, Ísland</span></p><ul class="pts"><li>Afhendi sérsniðinn hugbúnað fyrir lítil íslensk fyrirtæki frá þarfagreiningu til reksturs og þjónustu.</li><li>Smíðaði og rek StimplApp (fjölleigjenda SaaS) og efna.is (birgðakerfi fyrir skóla).</li><li>Leiðbeini starfsnema í hlutastarfi á sviði samfélagsmiðla með GitHub Projects og vikulegum fundum.</li></ul></li><li class="tl-i reveal"><span class="tl-node" aria-hidden="true"></span><p class="tl-date">maí 2025 → jún. 2025</p><h3 class="tl-role">Starfsnemi í hugbúnaðarþróun</h3><p class="tl-org">Barcelona Diputació, Institut del Teatre <span class="tl-place">· Barcelona, Spánn</span></p><ul class="pts"><li>Leiddi flutning á netþjónum sem minnkaði niðurtíma um 60% og þróaði fullstack-lausn (Java, TypeScript, Node.js) fyrir 10.000+ notendur.</li><li>Bætti PostgreSQL-gagnagrunn með 500.000+ færslum (40% styttri hleðslutími) og leiddi DSpace 7.6 flutning fyrir 15.000+ menningarminjar.</li></ul></li><li class="tl-i reveal"><span class="tl-node" aria-hidden="true"></span><p class="tl-date">okt. 2022 → maí 2025</p><h3 class="tl-role">Starfsnemi í gagnagreiningu</h3><p class="tl-org">Stripe <span class="tl-place">· Fjarvinna, Barcelona</span></p><ul class="pts"><li>Áhættulíkön fyrir 100.000+ færslur (Python, R) og forspárlíkön með 85% nákvæmni í svikagreiningu.</li><li>Sjálfvirk Tableau og Power BI mælaborð sem minnkuðu handvirka skýrslugerð um 70%.</li></ul></li><li class="tl-i reveal"><span class="tl-node" aria-hidden="true"></span><p class="tl-date">feb. 2022 → nóv. 2022</p><h3 class="tl-role">Starfsnemi í upplýsingatækni</h3><p class="tl-org">Polytechnic University of Catalonia (UPC) <span class="tl-place">· Barcelona, Spánn</span></p><ul class="pts"><li>Tækniaðstoð fyrir 500+ notendur (95% SLA), Microsoft 365, Active Directory, Windows Server og tölvuuppsetning.</li></ul></li></ol></div>
+</section>
+
+<section class="sec" id="education" aria-labelledby="education-h" data-sec="05">
+  <h2 class="sec-h" id="education-h"><span class="sec-idx" aria-hidden="true">05</span><span class="sec-sl" aria-hidden="true">//</span><span class="sec-t" data-scramble>Menntun</span><span class="sec-rule" aria-hidden="true"></span></h2>
+  <div class="edus"><article class="card edu ar-card reveal edu--now" data-tilt><p class="edu-date">ágú. 2026 → nú</p><h3 class="edu-deg">MSc í tölvunarfræði (netöryggi)</h3><p class="edu-school">Háskóli Íslands <span class="tl-place">· Reykjavík, Ísland</span></p><p class="edu-detail">Áhersla á netöryggi (ásamt tölvuöryggi við Háskólann í Reykjavík)</p></article><article class="card edu ar-card reveal" data-tilt><p class="edu-date">2020 → 2025</p><h3 class="edu-deg">BSc í tölvunarfræði</h3><p class="edu-school">Polytechnic University of Catalonia (UPC BarcelonaTech) <span class="tl-place">· Barcelona, Spánn</span></p><p class="edu-detail">Lokaverkefni með einkunn 9,7/10</p></article><article class="card edu ar-card reveal" data-tilt><p class="edu-date">2022</p><h3 class="edu-deg">Erasmus-skiptinám, Human-Centered Machine Learning</h3><p class="edu-school">Aalto University <span class="tl-place">· Helsinki, Finnland</span></p></article></div>
+</section>
+
+<section class="sec" id="skills" aria-labelledby="skills-h" data-sec="06">
+  <h2 class="sec-h" id="skills-h"><span class="sec-idx" aria-hidden="true">06</span><span class="sec-sl" aria-hidden="true">//</span><span class="sec-t" data-scramble>Færni og tungumál</span><span class="sec-rule" aria-hidden="true"></span></h2>
+  <div class="sk"><div class="sk-row reveal"><h3 class="sk-k">Öryggi og herðing</h3><ul class="tags" aria-label="Tags"><li>Linux</li><li>ufw</li><li>fail2ban</li><li>auditd</li><li>AIDE</li><li>TLS</li><li>Tailscale</li><li>nmap</li><li>Burp Suite</li><li>OWASP ZAP</li><li>sqlmap</li><li>hashcat</li><li>OpenVAS</li><li>psad</li><li>GreyNoise</li><li>Shodan</li></ul></div><div class="sk-row reveal"><h3 class="sk-k">Örugg hugbúnaðargerð</h3><ul class="tags" aria-label="Tags"><li>varnir gegn prompt injection</li><li>lágmarksheimildir</li><li>meðferð leyndarmála</li><li>sannprófun úttaks</li></ul></div><div class="sk-row reveal"><h3 class="sk-k">Forritun og vélbúnaður</h3><ul class="tags" aria-label="Tags"><li>Python</li><li>C</li><li>ESP32-S3</li><li>ESP-IDF</li><li>TypeScript</li><li>Java</li><li>SQL</li><li>Bash</li><li>R</li></ul></div><div class="sk-row reveal"><h3 class="sk-k">Innviðir og vefur</h3><ul class="tags" aria-label="Tags"><li>Docker</li><li>systemd</li><li>Prometheus</li><li>Grafana</li><li>Next.js</li><li>PostgreSQL</li><li>Prisma</li><li>GitHub Actions</li><li>Microsoft 365</li><li>Active Directory</li><li>Windows Server</li></ul></div></div>
+  <h3 class="more-h reveal">Tungumál</h3>
+  <ul class="lgs"><li class="lg reveal"><span class="lg-n">Enska</span><span class="lg-bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="lg-l">Móðurmál</span></li><li class="lg reveal"><span class="lg-n">Spænska</span><span class="lg-bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="lg-l">Móðurmál</span></li><li class="lg reveal"><span class="lg-n">Katalónska</span><span class="lg-bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="lg-l">Móðurmál</span></li><li class="lg reveal"><span class="lg-n">Franska</span><span class="lg-bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span class="lg-l">Mjög góð (C1)</span></li><li class="lg reveal"><span class="lg-n">Íslenska</span><span class="lg-bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span class="lg-l">Mjög góð</span></li></ul>
+</section>
+
+<section class="sec sec--contact" id="contact" aria-labelledby="contact-h" data-sec="07">
+  <h2 class="sec-h" id="contact-h"><span class="sec-idx" aria-hidden="true">07</span><span class="sec-sl" aria-hidden="true">//</span><span class="sec-t" data-scramble>Hafa samband</span><span class="sec-rule" aria-hidden="true"></span></h2>
+  <div class="contact">
+    <div class="contact-copy reveal">
+      <p class="contact-lead">Ég er opin fyrir starfsnámi og byrjendastörfum í netöryggi og upplýsingaöryggi.</p>
+      <p class="contact-close">Ef þetta hljómar eins og einhver sem vert er að tala við, væri ég fegin að heyra frá ykkur.</p>
+      <a class="btn btn--pri btn--lg" href="../assets/Soukaina-CV.pdf" download="Soukaina-Mahboub-Mehboub-CV.pdf" type="application/pdf"><span aria-hidden="true">↧</span> Sækja ferilskrá (PDF)</a>
+      <p class="cv-note">2 síður, á ensku</p>
+    </div>
+    <div class="card contact-card ar-card reveal" data-tilt>
+      <p class="card-cap">$ contact --soukaina</p>
+      <dl class="c-list">
+        <div class="c-row"><dt>netfang</dt><dd><a class="js-mail" href="#contact" data-u="ms.buobham.aniakuos" data-d="moc.liamg">soukaina.mahboub.sm [hjá] gmail [punktur] com</a></dd></div>
+        <div class="c-row"><dt>sími</dt><dd><a href="tel:+3547679796">(+354) 767 9796</a></dd></div>
+        <div class="c-row"><dt>linkedin</dt><dd><a href="https://linkedin.com/in/soukainamahboub" rel="noopener me" target="_blank">linkedin.com/in/soukainamahboub</a></dd></div>
+        <div class="c-row"><dt>github</dt><dd><a href="https://github.com/soukainacodes" rel="noopener me" target="_blank">github.com/soukainacodes</a></dd></div>
+        <div class="c-row"><dt>staður</dt><dd>Reykjavík, Ísland</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <p><span class="t-ps" aria-hidden="true">$</span> exit 0</p>
+  <p>© 2026 Soukaina Mahboub Mehboub · Kyrrstæður vefur. Engar vafrakökur, engin rakning. · Uppfært í desember 2026</p>
+  <p><a href="#top">Efst á síðu <span aria-hidden="true">↑</span></a></p>
+</footer>
+<script src="../assets/site.js?v=4" defer></script>
+</body>
+</html>

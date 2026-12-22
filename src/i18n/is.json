@@ -1,0 +1,266 @@
+{
+  "lang": "is",
+  "locale": "is_IS",
+  "path": "is/",
+  "meta": {
+    "title": "Soukaina Mahboub Mehboub · Netöryggi",
+    "description": "MSc-nemi í netöryggi við Háskóla Íslands, sigurvegari Gagnaþons 2026. Leita að starfsnámi eða byrjendastarfi í netöryggi og upplýsingaöryggi.",
+    "og_title": "Soukaina Mahboub Mehboub · Netöryggi",
+    "og_description": "Netöryggi í Reykjavík. 1. sæti í Gagnaþoni Hagstofu Íslands 2026, falskur aðgangspunktur og vélnámsgreinir á ESP32, SaaS í rekstri og hertir innviðir."
+  },
+  "ui": {
+    "skip": "Fara beint í efni",
+    "menu": "Valmynd",
+    "close": "Loka",
+    "theme": "Skipta um litaþema",
+    "theme_dark": "Dökkt",
+    "theme_light": "Ljóst",
+    "language": "Tungumál",
+    "download_cv": "Sækja ferilskrá (PDF)",
+    "cv_note": "2 síður, á ensku",
+    "scroll": "skruna til að þysja",
+    "section": "hluti",
+    "back_top": "Efst á síðu",
+    "local_time": "staðartími",
+    "hud_depth": "DÝPT"
+  },
+  "nav": {
+    "gagnathon": "Gagnaþon",
+    "projects": "Verkefni",
+    "about": "Um mig",
+    "experience": "Reynsla",
+    "education": "Menntun",
+    "skills": "Færni",
+    "contact": "Hafa samband"
+  },
+  "hero": {
+    "kicker": "Netöryggi · Reykjavík, Ísland",
+    "positioning": "Leita að starfsnámi eða byrjendastarfi í netöryggi og upplýsingaöryggi.",
+    "tagline": "Ég smíða kerfi og mæli þau á raunverulegum vélbúnaði og í rekstri.",
+    "cta_projects": "Skoða verk",
+    "terminal_title": "soukaina@reykjavik",
+    "status": [
+      ["notandi", "soukaina"],
+      ["áhersla", "netöryggi og upplýsingaöryggi"],
+      ["staður", "Reykjavík, Ísland"],
+      ["leitar", "starfsnám / byrjendastarf í öryggi"],
+      ["verðlaun", "1. sæti, Gagnaþon 2026"]
+    ],
+    "status_time_key": "klukkan",
+    "stats": [
+      ["1.", "sæti í Gagnaþoni Hagstofu Íslands 2026"],
+      ["1,00", "precision og recall á 98 beacon-merkjum (AL-GHUL)"],
+      ["~35", "Docker-gámar á eigin hertum netþjóni"],
+      ["5", "tungumál (EN, ES, CA, FR, IS)"]
+    ]
+  },
+  "gagnathon": {
+    "title": "Gagnaþon 2026",
+    "badge": "1. sæti · Braut 2",
+    "eyebrow": "Hagstofa Íslands · nóvember 2026",
+    "headline": "1. sæti í Gagnaþoni Hagstofu Íslands 2026 með Spurðu Hagstofuna.",
+    "summary": "Tvítyngt (íslenska og enska) aðstoðarkerfi sem svarar spurningum um gögn Hagstofu Íslands. Kerfið finnur réttu töflurnar, sækir gögnin og svarar með tölunum og upprunatöflunni. Ef gögnin eru ekki til segir það frá í stað þess að giska.",
+    "points": [
+      "Keyrði opin mállíkön (Gemma, Qwen) á JURECA-ofurtölvunni í Jülich með SLURM GPU-verkum.",
+      "Bjó til frosin prófunarsett og sérstakt þróunarsett og hélt aðeins breytingum sem mældust betur.",
+      "Unnið í tveggja manna teymi og hlaut 1. sæti í Braut 2."
+    ],
+    "facts": [
+      ["Niðurstaða", "1. sæti · Braut 2"],
+      ["Haldið af", "Hagstofa Íslands"],
+      ["Líkön", "Gemma, Qwen á JURECA (SLURM GPU)"],
+      ["Regla", "Halda aðeins því sem mælist betur"]
+    ],
+    "photo_tag": "MYNDAPLÁSS · GAGNAÞON 2026",
+    "photo_title": "Sigurmynd kemur hér",
+    "photo_hint": "Settu mynd í assets/gagnathon-2026.jpg til að birta hana hér.",
+    "photo_alt": "Soukaina í 1. sæti í Gagnaþoni Hagstofu Íslands 2026"
+  },
+  "projects": {
+    "title": "Verkefni",
+    "intro": "Raunverulegur vélbúnaður, hugbúnaður í rekstri og eigin hertir innviðir.",
+    "items": [
+      {
+        "id": "alghul",
+        "featured": true,
+        "name": "AL-GHUL vs the Watcher",
+        "subtitle": "Falskur WiFi-aðgangspunktur og vélnámsgreinir",
+        "badge": "Þráðlaust öryggi",
+        "badge_kind": "sec",
+        "context": "ESP32-S3 vélbúnaður · C / ESP-IDF · Python RandomForest · haust 2026",
+        "summary": "Falskur WiFi-aðgangspunktur (evil twin) á ESP32-S3 á móti „the Watcher“, vélnámsgreini sem þekkir falska punktinn á útvarpsfingrafari. Prófað í einangruðu tilraunaumhverfi heima, án deauthentication og án truflunarmerkja.",
+        "points": [
+          "Fastbúnaður í C með ESP-IDF (útvarpsupptaka, stjórnrás, OTA-uppfærslur) og annar ESP32 sem hlustar á loftið.",
+          "100% greining og 0% falskar viðvaranir í 6 lotum í beinni þegar tvíburinn skipti um dulargervi.",
+          "Sýndi fram á lestur leyndarmála í hreinum texta ef flash-dulkóðun er óvirk, ásamt mótvægi með flash-dulkóðun og secure boot."
+        ],
+        "meters_title": "watcher.eval · 98 beacon-merki í beinni",
+        "meters": [
+          ["accuracy", "1,00", 100],
+          ["precision", "1,00", 100],
+          ["recall", "1,00", 100],
+          ["falskar viðvaranir", "0,00", 0]
+        ],
+        "aside": "Al-ghul er vera úr arabískum þjóðsögum sem tekur á sig kunnuglega mynd til að lokka ferðalanga.",
+        "tags": ["ESP32-S3", "C", "ESP-IDF", "Python", "RandomForest", "Evil twin"]
+      },
+      {
+        "id": "stimplapp",
+        "name": "StimplApp",
+        "subtitle": "Fjölleigjenda SaaS-kerfi",
+        "badge": "Í rekstri",
+        "badge_kind": "live",
+        "context": "LausnaNet · smíðað og rekið frá upphafi til enda",
+        "summary": "Fjölleigjenda SaaS-kerfi fyrir stimpilklukku með QR-kóðum og starfsmannastjórnun, smíðað og rekið í gegnum LausnaNet á mínum eigin netþjóni.",
+        "points": [
+          "Aðskilin gögn hvers fyrirtækis og MANAGER-heimildir takmarkaðar við eigin deildir.",
+          "GitHub Actions CI með sjálfvirkum viðmótsútgáfum (afrit af gagnagrunni fyrst og afturköllun ef heilsuprófun bregst); breytingar á gagnagrunni, auðkenningu og API fara í handvirka yfirferð.",
+          "Útgáfuskýrslur með mállíkani með vörnum gegn prompt injection, leyndarmálavörn og strangri sannprófun."
+        ],
+        "tags": ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Docker", "GitHub Actions"]
+      },
+      {
+        "id": "homelab",
+        "name": "Hertur netþjónn heima",
+        "subtitle": "Eigin innviðir",
+        "badge": "Alltaf í gangi",
+        "badge_kind": "live",
+        "context": "Raspberry Pi 5 · 16 GB vinnsluminni · 1 TB NVMe · Ubuntu",
+        "summary": "Eigin netþjónn með um 35 Docker-gáma og 30 systemd-þjónustur, vaktaður og hertur eins og lítið rekstrarumhverfi.",
+        "points": [
+          "Herðing: ufw með SSH-takmörkun, fail2ban, auditd og daglegar AIDE-heilleikaskýrslur.",
+          "Vöktun: Prometheus, Grafana, Alertmanager, SMART-diskavöktun og watchdog.",
+          "Net og póstur: Pi-hole + Unbound DNS með keepalived, Akvorado flæðigreining, TLS reverse proxy, Tailscale VPN og LausnaNet mailcow."
+        ],
+        "tags": ["Linux", "Docker", "Prometheus", "fail2ban", "AIDE", "DNS"]
+      }
+    ],
+    "more_title": "Einnig smíðað",
+    "more": [
+      ["efna.is", "Birgðakerfi fyrir skóla: pantaðu vörur á einfaldri íslensku í stað eyðublaða.", "https://efna.is"],
+      ["Preinscripcions 3.0", "Greiningarvettvangur (50.000+ færslur, Flask/Angular/R/PostgreSQL, einkunn 9,7/10).", "https://upcommons.upc.edu/entities/publication/3b784391-9b1d-4f94-b9ef-7efaed6805ca"]
+    ]
+  },
+  "about": {
+    "title": "Um mig",
+    "paras": [
+      "Ég lærði tölvunarfræði í Barcelona og vélnám í Helsinki og bý nú á Íslandi. Samhliða MSc-námi í netöryggi við Háskóla Íslands rek ég LausnaNet, þar sem ég smíða og rek hugbúnað fyrir lítil íslensk fyrirtæki.",
+      "Mér líkar best hagnýt og sannreynanleg vinna: greinar með mældu hlutfalli falskra viðvarana, útgáfur sem draga sig örugglega til baka og að útskýra tæknileg atriði á einföldu máli."
+    ],
+    "card_title": "fingrafar",
+    "card": [
+      ["borgir", "Barcelona · Helsinki · Reykjavík"],
+      ["áhersla", "netöryggi, herðing, greining með vélnámi"],
+      ["fyrirtæki", "LausnaNet, frá júní 2025"],
+      ["tungumál", "enska, spænska, katalónska, franska, íslenska"]
+    ],
+    "card_note": "Ég nefndi fyrirtækið mitt á íslensku (LausnaNet) og falska aðgangspunktinn minn á arabísku (AL-GHUL)."
+  },
+  "experience": {
+    "title": "Reynsla",
+    "items": [
+      {
+        "role": "Stofnandi og hugbúnaðarverkfræðingur",
+        "org": "LausnaNet",
+        "place": "Selfoss, Ísland",
+        "dates": "jún. 2025 → nú",
+        "current": true,
+        "points": [
+          "Afhendi sérsniðinn hugbúnað fyrir lítil íslensk fyrirtæki frá þarfagreiningu til reksturs og þjónustu.",
+          "Smíðaði og rek StimplApp (fjölleigjenda SaaS) og efna.is (birgðakerfi fyrir skóla).",
+          "Leiðbeini starfsnema í hlutastarfi á sviði samfélagsmiðla með GitHub Projects og vikulegum fundum."
+        ]
+      },
+      {
+        "role": "Starfsnemi í hugbúnaðarþróun",
+        "org": "Barcelona Diputació, Institut del Teatre",
+        "place": "Barcelona, Spánn",
+        "dates": "maí 2025 → jún. 2025",
+        "points": [
+          "Leiddi flutning á netþjónum sem minnkaði niðurtíma um 60% og þróaði fullstack-lausn (Java, TypeScript, Node.js) fyrir 10.000+ notendur.",
+          "Bætti PostgreSQL-gagnagrunn með 500.000+ færslum (40% styttri hleðslutími) og leiddi DSpace 7.6 flutning fyrir 15.000+ menningarminjar."
+        ]
+      },
+      {
+        "role": "Starfsnemi í gagnagreiningu",
+        "org": "Stripe",
+        "place": "Fjarvinna, Barcelona",
+        "dates": "okt. 2022 → maí 2025",
+        "points": [
+          "Áhættulíkön fyrir 100.000+ færslur (Python, R) og forspárlíkön með 85% nákvæmni í svikagreiningu.",
+          "Sjálfvirk Tableau og Power BI mælaborð sem minnkuðu handvirka skýrslugerð um 70%."
+        ]
+      },
+      {
+        "role": "Starfsnemi í upplýsingatækni",
+        "org": "Polytechnic University of Catalonia (UPC)",
+        "place": "Barcelona, Spánn",
+        "dates": "feb. 2022 → nóv. 2022",
+        "points": [
+          "Tækniaðstoð fyrir 500+ notendur (95% SLA), Microsoft 365, Active Directory, Windows Server og tölvuuppsetning."
+        ]
+      }
+    ]
+  },
+  "education": {
+    "title": "Menntun",
+    "items": [
+      {
+        "degree": "MSc í tölvunarfræði (netöryggi)",
+        "school": "Háskóli Íslands",
+        "place": "Reykjavík, Ísland",
+        "dates": "ágú. 2026 → nú",
+        "current": true,
+        "detail": "Áhersla á netöryggi (ásamt tölvuöryggi við Háskólann í Reykjavík)"
+      },
+      {
+        "degree": "BSc í tölvunarfræði",
+        "school": "Polytechnic University of Catalonia (UPC BarcelonaTech)",
+        "place": "Barcelona, Spánn",
+        "dates": "2020 → 2025",
+        "detail": "Lokaverkefni með einkunn 9,7/10"
+      },
+      {
+        "degree": "Erasmus-skiptinám, Human-Centered Machine Learning",
+        "school": "Aalto University",
+        "place": "Helsinki, Finnland",
+        "dates": "2022"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Færni og tungumál",
+    "groups": [
+      ["Öryggi og herðing", ["Linux", "ufw", "fail2ban", "auditd", "AIDE", "TLS", "Tailscale", "nmap", "Burp Suite", "OWASP ZAP", "sqlmap", "hashcat", "OpenVAS", "psad", "GreyNoise", "Shodan"]],
+      ["Örugg hugbúnaðargerð", ["varnir gegn prompt injection", "lágmarksheimildir", "meðferð leyndarmála", "sannprófun úttaks"]],
+      ["Forritun og vélbúnaður", ["Python", "C", "ESP32-S3", "ESP-IDF", "TypeScript", "Java", "SQL", "Bash", "R"]],
+      ["Innviðir og vefur", ["Docker", "systemd", "Prometheus", "Grafana", "Next.js", "PostgreSQL", "Prisma", "GitHub Actions", "Microsoft 365", "Active Directory", "Windows Server"]]
+    ]
+  },
+  "languages": {
+    "title": "Tungumál",
+    "items": [
+      ["Enska", "Móðurmál", 5],
+      ["Spænska", "Móðurmál", 5],
+      ["Katalónska", "Móðurmál", 5],
+      ["Franska", "Mjög góð (C1)", 4],
+      ["Íslenska", "Mjög góð", 4]
+    ]
+  },
+  "contact": {
+    "title": "Hafa samband",
+    "lead": "Ég er opin fyrir starfsnámi og byrjendastörfum í netöryggi og upplýsingaöryggi.",
+    "closing": "Ef þetta hljómar eins og einhver sem vert er að tala við, væri ég fegin að heyra frá ykkur.",
+    "email": "netfang",
+    "phone": "sími",
+    "linkedin": "linkedin",
+    "github": "github",
+    "location": "staður",
+    "location_value": "Reykjavík, Ísland",
+    "noscript_email": "soukaina.mahboub.sm [hjá] gmail [punktur] com"
+  },
+  "footer": {
+    "line": "Kyrrstæður vefur. Engar vafrakökur, engin rakning.",
+    "updated": "Uppfært í desember 2026"
+  }
+}
