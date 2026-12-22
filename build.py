@@ -24,7 +24,7 @@ SITE = "https://soukaina.lausnanet.is/"
 LANGS = ["en", "is", "es", "fr"]
 LANG_NAMES = {"en": "English", "is": "Íslenska", "es": "Español", "fr": "Français"}
 SECTIONS = ["gagnathon", "projects", "about", "experience", "education", "skills", "contact"]
-ASSET_VERSION = "4"
+ASSET_VERSION = "5"
 
 
 def e(s: str) -> str:
